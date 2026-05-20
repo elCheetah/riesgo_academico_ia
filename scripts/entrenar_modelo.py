@@ -1,126 +1,79 @@
-import json
-import joblib
-from pathlib import Path
 import sys
+import os
+import json
+from pathlib import Path
 
-from sklearn.model_selection import train_test_split
+RUTA_PROYECTO = Path(__file__).resolve().parents[1]
+sys.path.append(str(RUTA_PROYECTO))
 
-RUTA_BASE = Path(__file__).resolve().parent.parent
-sys.path.append(str(RUTA_BASE))
-
+from modulos.carga_datos import cargar_datos
+from modulos.procesamiento import procesar_datos
+from modulos.evaluacion import evaluar_modelos
+from modulos.modelo import entrenar_modelos, guardar_modelos
+from modulos.graficas import guardar_graficas
 from modulos.configuracion import (
-    CARPETA_DATOS,
-    CARPETA_MODELOS,
-    CARPETA_REPORTES,
-    CARPETA_GRAFICAS,
-    RUTA_MODELO,
-    RUTA_COLUMNAS,
-    RUTA_DATOS_PROCESADOS,
-    COLUMNAS_ENTRADA,
-    COLUMNA_OBJETIVO
-)
-from modulos.carga_datos import buscar_dataset_en_carpeta, leer_dataset, limpiar_dataset
-from modulos.procesamiento import agregar_notas_calculadas
-from modulos.modelo import crear_pipeline_modelo, crear_busqueda_optimizada
-from modulos.evaluacion import (
-    evaluar_modelo,
-    guardar_metricas,
-    guardar_importancia_variables
-)
-from modulos.graficas import (
-    grafica_distribucion_general,
-    grafica_aprobados_reprobados_materia,
-    grafica_promedio_por_materia,
-    grafica_relacion_examenes,
-    grafica_riesgo_por_materia,
-    grafica_importancia_variables,
-    grafica_matriz_confusion,
-    grafica_comparacion_componentes
+    RUTA_REPORTE_DATOS_PROCESADOS,
+    RUTA_REPORTE_METRICAS,
+    RUTA_REPORTE_PREDICCIONES,
+    RUTA_REPORTE_IMPORTANCIA,
 )
 
 
-def crear_carpetas():
-    """Crea carpetas necesarias."""
-    CARPETA_DATOS.mkdir(exist_ok=True)
-    CARPETA_MODELOS.mkdir(exist_ok=True)
-    CARPETA_REPORTES.mkdir(exist_ok=True)
-    CARPETA_GRAFICAS.mkdir(exist_ok=True)
+def guardar_reportes(datos, modelos, metricas):
+    os.makedirs("reportes", exist_ok=True)
 
+    datos.to_csv(RUTA_REPORTE_DATOS_PROCESADOS, index=False, encoding="utf-8")
 
-def guardar_graficas(datos, metricas, importancias):
-    """Guarda gráficas como imágenes."""
-    graficas = {
-        "01_distribucion_general.png": grafica_distribucion_general(datos),
-        "02_aprobados_reprobados_materia.png": grafica_aprobados_reprobados_materia(datos),
-        "03_promedio_por_materia.png": grafica_promedio_por_materia(datos),
-        "04_relacion_examenes.png": grafica_relacion_examenes(datos),
-        "05_riesgo_por_materia.png": grafica_riesgo_por_materia(datos),
-        "06_importancia_variables.png": grafica_importancia_variables(importancias),
-        "07_matriz_confusion.png": grafica_matriz_confusion(metricas),
-        "08_componentes_por_materia.png": grafica_comparacion_componentes(datos)
-    }
+    with open(RUTA_REPORTE_METRICAS, "w", encoding="utf-8") as archivo:
+        json.dump(metricas, archivo, indent=4, ensure_ascii=False)
 
-    for nombre, figura in graficas.items():
-        figura.savefig(CARPETA_GRAFICAS / nombre, bbox_inches="tight")
+    muestra = datos.head(10).copy()
+    X = muestra[modelos["features_caso_2"]]
+
+    muestra["riesgo_predicho"] = modelos["modelo_riesgo_caso2"].predict(X)
+    muestra["nota_segundo_estimada"] = modelos["modelo_nota_segundo"].predict(X)
+    muestra.to_csv(RUTA_REPORTE_PREDICCIONES, index=False, encoding="utf-8")
+
+    importancias = modelos["modelo_riesgo_caso2"].feature_importances_
+    with open(RUTA_REPORTE_IMPORTANCIA, "w", encoding="utf-8") as archivo:
+        archivo.write("variable,importancia\n")
+        for variable, importancia in zip(modelos["features_caso_2"], importancias):
+            archivo.write(f"{variable},{importancia}\n")
 
 
 def main():
-    crear_carpetas()
+    print("Cargando datos...")
+    datos = cargar_datos()
 
-    ruta_dataset = buscar_dataset_en_carpeta(CARPETA_DATOS)
+    print("Procesando datos...")
+    datos = procesar_datos(datos)
 
-    print(f"Dataset encontrado: {ruta_dataset}")
+    print("Evaluando modelos...")
+    metricas, matriz_confusion = evaluar_modelos(datos)
 
-    datos = leer_dataset(ruta_dataset)
-    datos = limpiar_dataset(datos)
-    datos = agregar_notas_calculadas(datos)
+    print("Entrenando modelos finales...")
+    modelos = entrenar_modelos(datos)
+    modelos["metricas"] = metricas
 
-    datos.to_csv(RUTA_DATOS_PROCESADOS, index=False, encoding="utf-8-sig")
+    print("Guardando modelos...")
+    guardar_modelos(modelos)
 
-    x = datos[COLUMNAS_ENTRADA]
-    y = datos[COLUMNA_OBJETIVO]
+    print("Generando reportes...")
+    guardar_reportes(datos, modelos, metricas)
 
-    x_entrenamiento, x_prueba, y_entrenamiento, y_prueba = train_test_split(
-        x,
-        y,
-        test_size=0.20,
-        random_state=42,
-        stratify=y
-    )
+    print("Generando gráficas...")
+    guardar_graficas(datos, metricas, matriz_confusion)
 
-    pipeline = crear_pipeline_modelo()
-    busqueda = crear_busqueda_optimizada(pipeline)
-
-    print("Entrenando modelo Random Forest con GridSearchCV...")
-    busqueda.fit(x_entrenamiento, y_entrenamiento)
-
-    mejor_modelo = busqueda.best_estimator_
-
-    metricas = evaluar_modelo(mejor_modelo, x_prueba, y_prueba)
-    metricas["cantidad_total_datos"] = int(len(datos))
-    metricas["datos_entrenamiento"] = int(len(x_entrenamiento))
-    metricas["datos_prueba"] = int(len(x_prueba))
-    metricas["mejores_parametros"] = busqueda.best_params_
-
-    guardar_metricas(metricas)
-
-    importancias = guardar_importancia_variables(mejor_modelo)
-
-    joblib.dump(mejor_modelo, RUTA_MODELO)
-    joblib.dump(COLUMNAS_ENTRADA, RUTA_COLUMNAS)
-
-    guardar_graficas(datos, metricas, importancias)
-
-    print("\nModelo entrenado correctamente.")
-    print(f"Datos usados: {len(datos)}")
-    print(f"Exactitud: {metricas['exactitud']}")
-    print(f"Precisión: {metricas['precision']}")
-    print(f"Recall: {metricas['sensibilidad_recall']}")
-    print(f"F1-Score: {metricas['f1_score']}")
-    print(f"AUC-ROC: {metricas['auc_roc']}")
-    print("\nMejores parámetros:")
-    print(json.dumps(busqueda.best_params_, indent=4, ensure_ascii=False))
-    print(f"\nModelo guardado en: {RUTA_MODELO}")
+    print()
+    print("Proceso terminado correctamente.")
+    print("Archivos generados:")
+    print("- modelos/modelo_riesgo.pkl")
+    print("- modelos/columnas_modelo.pkl")
+    print("- reportes/datos_procesados.csv")
+    print("- reportes/metricas_modelo.json")
+    print("- reportes/predicciones_prueba.csv")
+    print("- reportes/importancia_variables.csv")
+    print("- graficas/*.png")
 
 
 if __name__ == "__main__":

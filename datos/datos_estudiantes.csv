@@ -1,0 +1,41 @@
+id_estudiante,materia,nota_primer_parcial,tareas_primer_parcial,actividades_primer_parcial,faltas_primer_parcial,horas_estudio_primer_parcial,tareas_segundo_parcial,actividades_segundo_parcial,faltas_segundo_parcial,horas_estudio_segundo_parcial,nota_segundo_parcial,promedio_final,aprobo,riesgo
+1,Matemática,45,60,55,5,2,70,65,3,3,48,46.5,No,Alto
+2,Matemática,50,65,60,4,3,80,75,2,6,58,54.0,Si,Medio
+3,Programación,35,40,45,7,1,50,45,6,2,38,36.5,No,Alto
+4,Programación,70,85,80,1,6,90,88,1,8,82,76.0,Si,Bajo
+5,Base de Datos,60,75,70,2,5,80,78,2,6,68,64.0,Si,Bajo
+6,Base de Datos,48,55,50,5,2,85,80,2,7,62,55.0,Si,Medio
+7,Redes,55,70,65,3,4,60,58,4,3,50,52.5,Si,Medio
+8,Redes,80,95,90,0,8,96,94,0,9,88,84.0,Si,Bajo
+9,Matemática,42,50,45,6,2,55,50,5,2,40,41.0,No,Alto
+10,Programación,65,80,75,2,5,85,82,1,7,75,70.0,Si,Bajo
+11,Base de Datos,30,35,40,8,1,45,40,7,1,32,31.0,No,Alto
+12,Redes,75,88,84,1,7,90,86,1,8,80,77.5,Si,Bajo
+13,Matemática,52,60,62,4,3,72,70,3,5,57,54.5,Si,Medio
+14,Programación,38,45,42,7,1,60,55,5,3,44,41.0,No,Alto
+15,Base de Datos,68,82,78,2,6,87,85,1,7,76,72.0,Si,Bajo
+16,Redes,57,70,68,3,4,78,75,2,5,64,60.5,Si,Medio
+17,Matemática,46,58,52,5,2,65,60,4,3,49,47.5,No,Alto
+18,Programación,62,77,72,2,5,84,80,1,7,72,67.0,Si,Bajo
+19,Base de Datos,40,48,50,6,2,70,68,3,6,55,47.5,No,Medio
+20,Redes,72,90,88,1,7,92,90,0,8,84,78.0,Si,Bajo
+21,Matemática,49,64,59,4,3,82,78,2,7,61,55.0,Si,Medio
+22,Programación,33,42,38,8,1,48,45,6,2,36,34.5,No,Alto
+23,Base de Datos,59,74,70,2,5,76,74,2,5,65,62.0,Si,Medio
+24,Redes,66,82,80,1,6,88,86,1,8,78,72.0,Si,Bajo
+25,Matemática,44,55,50,5,2,62,58,4,3,47,45.5,No,Alto
+26,Programación,53,68,64,3,4,79,76,2,6,63,58.0,Si,Medio
+27,Base de Datos,78,92,89,0,8,94,92,0,9,86,82.0,Si,Bajo
+28,Redes,36,44,40,7,1,52,50,6,2,39,37.5,No,Alto
+29,Matemática,61,76,73,2,5,83,79,1,7,70,65.5,Si,Bajo
+30,Programación,47,62,57,5,2,68,65,3,5,54,50.5,No,Medio
+31,Base de Datos,58,72,69,3,4,82,79,2,6,66,62.0,Si,Medio
+32,Redes,34,39,41,8,1,44,42,7,1,35,34.5,No,Alto
+33,Matemática,69,84,81,1,6,89,87,1,8,79,74.0,Si,Bajo
+34,Programación,51,66,61,4,3,75,72,3,5,59,55.0,Si,Medio
+35,Base de Datos,43,54,51,5,2,58,55,5,2,45,44.0,No,Alto
+36,Redes,74,89,86,1,7,91,89,0,8,83,78.5,Si,Bajo
+37,Matemática,56,71,67,3,4,81,77,2,6,64,60.0,Si,Medio
+38,Programación,39,47,46,6,2,57,53,5,3,43,41.0,No,Alto
+39,Base de Datos,63,79,76,2,5,84,83,1,7,73,68.0,Si,Bajo
+40,Redes,41,53,49,6,2,66,64,3,5,52,46.5,No,Medio

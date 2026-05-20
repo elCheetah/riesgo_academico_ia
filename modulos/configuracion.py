@@ -1,55 +1,36 @@
-from pathlib import Path
+RUTA_DATASET_EXCEL = "datos/datos_estudiantes.xlsx"
+RUTA_DATASET_CSV = "datos/datos_estudiantes.csv"
 
-RUTA_BASE = Path(__file__).resolve().parent.parent
+RUTA_MODELO = "modelos/modelo_riesgo.pkl"
+RUTA_COLUMNAS = "modelos/columnas_modelo.pkl"
 
-CARPETA_DATOS = RUTA_BASE / "datos"
-CARPETA_MODELOS = RUTA_BASE / "modelos"
-CARPETA_REPORTES = RUTA_BASE / "reportes"
-CARPETA_GRAFICAS = RUTA_BASE / "graficas"
+RUTA_REPORTE_DATOS_PROCESADOS = "reportes/datos_procesados.csv"
+RUTA_REPORTE_METRICAS = "reportes/metricas_modelo.json"
+RUTA_REPORTE_PREDICCIONES = "reportes/predicciones_prueba.csv"
+RUTA_REPORTE_IMPORTANCIA = "reportes/importancia_variables.csv"
 
-RUTA_MODELO = CARPETA_MODELOS / "modelo_riesgo.pkl"
-RUTA_COLUMNAS = CARPETA_MODELOS / "columnas_modelo.pkl"
-RUTA_DATOS_PROCESADOS = CARPETA_REPORTES / "datos_procesados.csv"
-RUTA_METRICAS = CARPETA_REPORTES / "metricas_modelo.json"
-RUTA_IMPORTANCIAS = CARPETA_REPORTES / "importancia_variables.csv"
-RUTA_PREDICCIONES_PRUEBA = CARPETA_REPORTES / "predicciones_prueba.csv"
+CARPETA_GRAFICAS = "graficas"
 
-COLUMNAS_BASE = [
-    "estudiante",
-    "materia",
-    "examen_1",
-    "practica_1",
-    "tareas_1",
-    "examen_2",
-    "practica_2",
-    "tareas_2"
+FEATURES_CASO_1 = [
+    "nota_primer_parcial",
+    "tareas_primer_parcial",
+    "actividades_primer_parcial",
+    "faltas_primer_parcial",
+    "horas_estudio_primer_parcial",
 ]
 
-COLUMNAS_ENTRADA = [
-    "materia",
-    "examen_1",
-    "practica_1",
-    "tareas_1",
-    "examen_2",
-    "practica_2",
-    "tareas_2"
+FEATURES_CASO_2 = [
+    "nota_primer_parcial",
+    "tareas_primer_parcial",
+    "actividades_primer_parcial",
+    "faltas_primer_parcial",
+    "horas_estudio_primer_parcial",
+    "tareas_segundo_parcial",
+    "actividades_segundo_parcial",
+    "faltas_segundo_parcial",
+    "horas_estudio_segundo_parcial",
 ]
 
-COLUMNAS_NOTAS = [
-    "examen_1",
-    "practica_1",
-    "tareas_1",
-    "examen_2",
-    "practica_2",
-    "tareas_2"
-]
-
-COLUMNA_OBJETIVO = "riesgo_reprobacion"
-
-MATERIAS_PREDETERMINADAS = [
-    "Matemáticas",
-    "Programación",
-    "Física",
-    "Estadística",
-    "Base de Datos"
-]
+COLUMNA_RIESGO = "riesgo"
+COLUMNA_APROBO = "aprobo"
+COLUMNA_NOTA_SEGUNDO = "nota_segundo_parcial"
