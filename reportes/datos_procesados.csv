@@ -1,0 +1,1001 @@
+﻿estudiante,materia,examen_1,practica_1,tareas_1,examen_2,practica_2,tareas_2,primer_parcial,segundo_parcial,promedio_final,riesgo_reprobacion,estado
+EST-0001,Programación,73,97,91,63,100,58,81.99999999999999,73.6,77.79999999999998,0,Aprobado / Sin riesgo
+EST-0002,Matemáticas,38,88,53,61,86,54,54.5,67.80000000000001,61.150000000000006,0,Aprobado / Sin riesgo
+EST-0003,Programación,45,38,88,20,38,75,47.2,30.9,39.05,1,Reprobado / En riesgo
+EST-0004,Física,7,28,89,21,64,50,21.5,36.8,29.15,1,Reprobado / En riesgo
+EST-0005,Programación,100,85,79,28,58,68,93.4,41.0,67.2,0,Aprobado / Sin riesgo
+EST-0006,Física,44,82,72,43,71,50,58.2,52.1,55.150000000000006,0,Aprobado / Sin riesgo
+EST-0007,Programación,54,56,50,27,79,38,54.2,43.699999999999996,48.95,1,Reprobado / En riesgo
+EST-0008,Base de Datos,38,55,63,39,98,87,45.599999999999994,61.5,53.55,0,Aprobado / Sin riesgo
+EST-0009,Base de Datos,80,81,55,82,38,72,77.8,67.8,72.8,0,Aprobado / Sin riesgo
+EST-0010,Programación,18,78,65,46,85,61,40.699999999999996,59.199999999999996,49.949999999999996,1,Reprobado / En riesgo
+EST-0011,Física,68,34,74,37,100,48,58.4,57.0,57.7,0,Aprobado / Sin riesgo
+EST-0012,Programación,41,38,36,67,53,74,39.6,63.49999999999999,51.55,0,Aprobado / Sin riesgo
+EST-0013,Física,89,63,64,60,78,69,78.7,66.3,72.5,0,Aprobado / Sin riesgo
+EST-0014,Física,85,85,74,43,60,71,83.9,50.9,67.4,0,Aprobado / Sin riesgo
+EST-0015,Matemáticas,55,55,44,49,23,97,53.9,46.0,49.95,1,Reprobado / En riesgo
+EST-0016,Programación,58,79,71,41,40,40,65.6,40.599999999999994,53.099999999999994,0,Aprobado / Sin riesgo
+EST-0017,Estadística,78,59,47,37,81,76,69.2,54.1,61.650000000000006,0,Aprobado / Sin riesgo
+EST-0018,Matemáticas,37,64,82,42,83,91,49.6,59.199999999999996,54.4,0,Aprobado / Sin riesgo
+EST-0019,Base de Datos,35,60,58,20,69,37,44.8,36.400000000000006,40.6,1,Reprobado / En riesgo
+EST-0020,Matemáticas,51,70,64,67,81,44,57.99999999999999,68.9,63.45,0,Aprobado / Sin riesgo
+EST-0021,Programación,68,92,61,67,70,64,74.49999999999999,67.6,71.04999999999998,0,Aprobado / Sin riesgo
+EST-0022,Programación,88,79,73,78,71,80,83.8,76.1,79.94999999999999,0,Aprobado / Sin riesgo
+EST-0023,Física,59,52,58,55,47,62,56.8,53.300000000000004,55.05,0,Aprobado / Sin riesgo
+EST-0024,Matemáticas,25,66,59,48,76,74,40.699999999999996,58.99999999999999,49.849999999999994,1,Reprobado / En riesgo
+EST-0025,Estadística,29,65,48,35,47,73,41.7,42.400000000000006,42.050000000000004,1,Reprobado / En riesgo
+EST-0026,Matemáticas,58,61,81,57,74,50,61.199999999999996,61.39999999999999,61.3,0,Aprobado / Sin riesgo
+EST-0027,Estadística,81,47,45,44,66,69,67.2,53.1,60.150000000000006,0,Aprobado / Sin riesgo
+EST-0028,Matemáticas,77,51,71,57,39,60,68.6,51.89999999999999,60.24999999999999,0,Aprobado / Sin riesgo
+EST-0029,Base de Datos,60,98,63,97,55,67,71.7,81.39999999999999,76.55,0,Aprobado / Sin riesgo
+EST-0030,Programación,24,100,68,52,48,90,51.2,54.599999999999994,52.9,0,Aprobado / Sin riesgo
+EST-0031,Matemáticas,91,53,92,33,67,53,79.7,45.2,62.45,0,Aprobado / Sin riesgo
+EST-0032,Programación,49,83,74,27,76,75,61.699999999999996,46.5,54.099999999999994,0,Aprobado / Sin riesgo
+EST-0033,Base de Datos,45,78,73,55,63,62,57.7,58.1,57.900000000000006,0,Aprobado / Sin riesgo
+EST-0034,Base de Datos,60,60,80,28,67,53,62.0,42.2,52.1,0,Aprobado / Sin riesgo
+EST-0035,Estadística,33,67,67,38,80,16,46.6,48.4,47.5,1,Reprobado / En riesgo
+EST-0036,Física,48,83,57,61,79,83,59.4,68.6,64.0,0,Aprobado / Sin riesgo
+EST-0037,Estadística,23,32,49,94,66,73,28.299999999999997,83.5,55.9,0,Aprobado / Sin riesgo
+EST-0038,Matemáticas,67,40,87,38,79,53,60.9,51.8,56.349999999999994,0,Aprobado / Sin riesgo
+EST-0039,Base de Datos,74,73,73,58,53,71,73.6,57.8,65.69999999999999,0,Aprobado / Sin riesgo
+EST-0040,Física,61,47,67,79,60,95,57.400000000000006,74.9,66.15,0,Aprobado / Sin riesgo
+EST-0041,Matemáticas,53,89,59,2,44,45,64.4,18.9,41.650000000000006,1,Reprobado / En riesgo
+EST-0042,Base de Datos,38,63,99,60,42,52,51.6,53.800000000000004,52.7,0,Aprobado / Sin riesgo
+EST-0043,Programación,57,58,48,45,41,97,56.39999999999999,49.0,52.699999999999996,0,Aprobado / Sin riesgo
+EST-0044,Programación,80,75,91,56,49,67,79.6,55.0,67.3,0,Aprobado / Sin riesgo
+EST-0045,Física,60,40,69,13,50,57,54.9,28.5,41.7,1,Reprobado / En riesgo
+EST-0046,Física,68,74,52,97,48,75,68.2,80.1,74.15,0,Aprobado / Sin riesgo
+EST-0047,Base de Datos,68,75,53,60,86,74,68.6,69.2,68.9,0,Aprobado / Sin riesgo
+EST-0048,Física,52,65,94,58,41,48,60.1,51.89999999999999,56.0,0,Aprobado / Sin riesgo
+EST-0049,Estadística,31,30,69,42,30,100,34.5,44.2,39.35,1,Reprobado / En riesgo
+EST-0050,Física,51,72,82,45,34,74,60.4,44.6,52.5,0,Aprobado / Sin riesgo
+EST-0051,Estadística,0,64,92,60,35,62,28.4,52.7,40.55,1,Reprobado / En riesgo
+EST-0052,Programación,32,64,70,89,96,82,45.4,90.39999999999999,67.89999999999999,0,Aprobado / Sin riesgo
+EST-0053,Programación,84,75,72,91,25,92,80.10000000000001,71.3,75.7,0,Aprobado / Sin riesgo
+EST-0054,Física,47,78,64,57,83,40,57.99999999999999,63.099999999999994,60.55,0,Aprobado / Sin riesgo
+EST-0055,Estadística,28,49,99,46,60,90,41.4,54.599999999999994,48.0,1,Reprobado / En riesgo
+EST-0056,Física,77,32,92,22,73,79,65.0,42.99999999999999,54.0,0,Aprobado / Sin riesgo
+EST-0057,Física,84,82,74,49,66,69,82.4,56.1,69.25,0,Aprobado / Sin riesgo
+EST-0058,Física,50,68,60,45,29,60,56.4,41.7,49.05,1,Reprobado / En riesgo
+EST-0059,Estadística,14,66,80,50,55,39,36.2,50.4,43.3,1,Reprobado / En riesgo
+EST-0060,Programación,58,89,85,94,73,91,70.0,87.39999999999999,78.69999999999999,0,Aprobado / Sin riesgo
+EST-0061,Física,55,53,52,34,56,68,54.1,44.0,49.05,1,Reprobado / En riesgo
+EST-0062,Física,19,30,45,22,44,36,24.9,30.0,27.45,1,Reprobado / En riesgo
+EST-0063,Física,71,44,62,19,40,55,62.0,28.9,45.45,1,Reprobado / En riesgo
+EST-0064,Matemáticas,63,90,62,41,40,51,71.0,41.699999999999996,56.349999999999994,0,Aprobado / Sin riesgo
+EST-0065,Física,28,38,46,28,46,46,32.800000000000004,35.2,34.0,1,Reprobado / En riesgo
+EST-0066,Programación,100,72,89,100,100,85,90.5,98.5,94.5,0,Aprobado / Sin riesgo
+EST-0067,Física,31,59,57,37,67,88,42.0,51.099999999999994,46.55,1,Reprobado / En riesgo
+EST-0068,Física,56,62,65,25,80,73,58.7,46.3,52.5,0,Aprobado / Sin riesgo
+EST-0069,Estadística,54,78,47,40,52,40,60.5,43.6,52.05,0,Aprobado / Sin riesgo
+EST-0070,Matemáticas,33,69,92,50,46,65,49.7,50.3,50.0,1,Reprobado / En riesgo
+EST-0071,Matemáticas,69,60,60,42,51,30,65.4,43.5,54.45,0,Aprobado / Sin riesgo
+EST-0072,Programación,42,69,74,30,36,81,53.3,36.9,45.099999999999994,1,Reprobado / En riesgo
+EST-0073,Física,61,52,74,57,88,78,59.6,68.39999999999999,64.0,0,Aprobado / Sin riesgo
+EST-0074,Estadística,16,73,56,74,83,57,37.1,75.0,56.05,0,Aprobado / Sin riesgo
+EST-0075,Base de Datos,63,92,68,52,89,96,72.19999999999999,67.5,69.85,0,Aprobado / Sin riesgo
+EST-0076,Matemáticas,46,69,49,93,57,44,53.199999999999996,77.3,65.25,0,Aprobado / Sin riesgo
+EST-0077,Estadística,61,70,86,62,76,41,66.2,64.1,65.15,0,Aprobado / Sin riesgo
+EST-0078,Programación,67,80,80,83,69,93,72.19999999999999,79.8,76.0,0,Aprobado / Sin riesgo
+EST-0079,Física,53,66,70,56,47,83,58.599999999999994,56.0,57.3,0,Aprobado / Sin riesgo
+EST-0080,Matemáticas,68,69,68,26,56,76,68.3,40.0,54.15,0,Aprobado / Sin riesgo
+EST-0081,Estadística,63,66,49,21,67,73,62.49999999999999,40.0,51.25,0,Aprobado / Sin riesgo
+EST-0082,Física,68,66,65,9,61,100,67.1,33.7,50.4,1,Reprobado / En riesgo
+EST-0083,Base de Datos,82,72,70,56,76,100,77.8,66.4,72.1,0,Aprobado / Sin riesgo
+EST-0084,Programación,46,59,61,72,45,100,51.4,66.69999999999999,59.05,0,Aprobado / Sin riesgo
+EST-0085,Matemáticas,76,74,79,42,88,71,75.7,58.699999999999996,67.2,0,Aprobado / Sin riesgo
+EST-0086,Base de Datos,18,64,76,46,46,73,37.6,48.7,43.150000000000006,1,Reprobado / En riesgo
+EST-0087,Física,22,80,67,53,44,43,43.900000000000006,49.3,46.6,1,Reprobado / En riesgo
+EST-0088,Física,0,34,80,77,50,31,18.2,64.3,41.25,1,Reprobado / En riesgo
+EST-0089,Física,96,76,77,8,81,51,88.1,34.2,61.15,0,Aprobado / Sin riesgo
+EST-0090,Física,60,57,76,66,62,48,60.699999999999996,63.0,61.849999999999994,0,Aprobado / Sin riesgo
+EST-0091,Base de Datos,61,64,65,59,77,39,62.3,62.4,62.349999999999994,0,Aprobado / Sin riesgo
+EST-0092,Física,22,71,63,66,40,58,40.8,57.400000000000006,49.1,1,Reprobado / En riesgo
+EST-0093,Física,62,76,51,33,78,46,65.1,47.800000000000004,56.45,0,Aprobado / Sin riesgo
+EST-0094,Matemáticas,47,84,88,16,46,61,62.2,29.5,45.85,1,Reprobado / En riesgo
+EST-0095,Matemáticas,0,87,35,53,63,60,29.599999999999998,56.699999999999996,43.15,1,Reprobado / En riesgo
+EST-0096,Programación,64,73,46,83,97,100,64.89999999999999,88.89999999999999,76.89999999999999,0,Aprobado / Sin riesgo
+EST-0097,Programación,42,63,62,100,84,72,50.3,92.4,71.35,0,Aprobado / Sin riesgo
+EST-0098,Matemáticas,56,77,79,54,65,53,64.60000000000001,57.2,60.900000000000006,0,Aprobado / Sin riesgo
+EST-0099,Matemáticas,40,84,50,64,70,95,54.2,68.9,61.550000000000004,0,Aprobado / Sin riesgo
+EST-0100,Matemáticas,73,72,65,26,82,47,71.89999999999999,44.9,58.39999999999999,0,Aprobado / Sin riesgo
+EST-0101,Programación,59,89,98,60,77,99,71.89999999999999,69.0,70.44999999999999,0,Aprobado / Sin riesgo
+EST-0102,Física,51,22,66,42,88,63,43.8,57.89999999999999,50.849999999999994,1,Reprobado / En riesgo
+EST-0103,Programación,20,40,100,100,49,56,34.0,80.3,57.15,0,Aprobado / Sin riesgo
+EST-0104,Estadística,53,77,76,35,79,68,62.49999999999999,51.5,57.0,0,Aprobado / Sin riesgo
+EST-0105,Matemáticas,64,75,75,2,74,58,68.4,29.2,48.800000000000004,1,Reprobado / En riesgo
+EST-0106,Estadística,77,56,52,48,49,84,68.2,51.9,60.05,0,Aprobado / Sin riesgo
+EST-0107,Física,33,67,65,45,80,71,46.4,58.1,52.25,0,Aprobado / Sin riesgo
+EST-0108,Física,51,79,48,64,68,49,59.099999999999994,63.699999999999996,61.39999999999999,0,Aprobado / Sin riesgo
+EST-0109,Matemáticas,56,54,97,21,47,81,59.5,34.8,47.15,1,Reprobado / En riesgo
+EST-0110,Programación,80,83,65,70,37,64,79.4,59.5,69.45,0,Aprobado / Sin riesgo
+EST-0111,Estadística,54,54,46,75,23,60,53.199999999999996,57.9,55.55,0,Aprobado / Sin riesgo
+EST-0112,Matemáticas,44,42,64,44,26,73,45.4,41.5,43.45,1,Reprobado / En riesgo
+EST-0113,Programación,100,47,67,87,78,56,80.8,81.19999999999999,81.0,0,Aprobado / Sin riesgo
+EST-0114,Estadística,60,72,64,28,82,56,63.99999999999999,47.0,55.5,0,Aprobado / Sin riesgo
+EST-0115,Física,23,40,53,67,52,57,31.099999999999998,61.5,46.3,1,Reprobado / En riesgo
+EST-0116,Programación,65,73,52,15,69,91,66.1,38.8,52.449999999999996,0,Aprobado / Sin riesgo
+EST-0117,Estadística,74,59,51,49,82,56,67.19999999999999,59.6,63.39999999999999,0,Aprobado / Sin riesgo
+EST-0118,Base de Datos,48,75,84,54,59,94,59.699999999999996,59.49999999999999,59.599999999999994,0,Aprobado / Sin riesgo
+EST-0119,Programación,92,53,53,16,97,73,76.39999999999999,46.0,61.199999999999996,0,Aprobado / Sin riesgo
+EST-0120,Física,41,62,67,79,41,73,49.9,67.0,58.45,0,Aprobado / Sin riesgo
+EST-0121,Física,64,81,73,41,59,77,70.0,50.0,60.0,0,Aprobado / Sin riesgo
+EST-0122,Estadística,61,55,74,33,30,37,60.5,32.5,46.5,1,Reprobado / En riesgo
+EST-0123,Estadística,24,85,46,57,86,44,44.5,64.4,54.45,0,Aprobado / Sin riesgo
+EST-0124,Física,55,62,42,43,50,28,55.8,43.599999999999994,49.699999999999996,1,Reprobado / En riesgo
+EST-0125,Matemáticas,100,80,43,32,80,82,88.3,51.400000000000006,69.85,0,Aprobado / Sin riesgo
+EST-0126,Matemáticas,73,92,90,57,73,62,80.39999999999999,62.3,71.35,0,Aprobado / Sin riesgo
+EST-0127,Programación,69,49,86,56,59,50,64.69999999999999,56.3,60.49999999999999,0,Aprobado / Sin riesgo
+EST-0128,Base de Datos,51,81,72,42,53,78,62.1,48.89999999999999,55.5,0,Aprobado / Sin riesgo
+EST-0129,Estadística,22,66,87,82,62,73,41.7,75.1,58.4,0,Aprobado / Sin riesgo
+EST-0130,Base de Datos,41,60,77,26,100,51,50.3,50.7,50.5,1,Reprobado / En riesgo
+EST-0131,Base de Datos,17,63,78,100,99,62,36.9,95.9,66.4,0,Aprobado / Sin riesgo
+EST-0132,Matemáticas,27,38,45,57,66,83,32.1,62.3,47.2,1,Reprobado / En riesgo
+EST-0133,Física,54,75,42,15,68,76,59.1,37.0,48.05,1,Reprobado / En riesgo
+EST-0134,Física,39,60,75,56,53,64,48.9,55.9,52.4,0,Aprobado / Sin riesgo
+EST-0135,Matemáticas,45,71,65,26,40,45,54.8,32.1,43.45,1,Reprobado / En riesgo
+EST-0136,Programación,55,79,100,39,72,100,66.7,55.0,60.85,0,Aprobado / Sin riesgo
+EST-0137,Programación,37,55,94,52,41,62,48.1,49.7,48.900000000000006,1,Reprobado / En riesgo
+EST-0138,Base de Datos,54,62,59,25,77,29,56.9,40.99999999999999,48.949999999999996,1,Reprobado / En riesgo
+EST-0139,Estadística,72,47,90,9,82,66,66.3,36.599999999999994,51.449999999999996,0,Aprobado / Sin riesgo
+EST-0140,Estadística,92,83,61,73,83,63,86.19999999999999,74.99999999999999,80.6,0,Aprobado / Sin riesgo
+EST-0141,Matemáticas,60,68,72,6,91,63,63.6,37.2,50.400000000000006,1,Reprobado / En riesgo
+EST-0142,Matemáticas,64,63,93,50,50,72,66.6,52.2,59.4,0,Aprobado / Sin riesgo
+EST-0143,Física,61,71,55,63,60,41,63.400000000000006,59.9,61.650000000000006,0,Aprobado / Sin riesgo
+EST-0144,Física,32,85,41,55,55,57,48.800000000000004,55.2,52.0,0,Aprobado / Sin riesgo
+EST-0145,Estadística,17,73,71,15,46,47,39.199999999999996,27.499999999999996,33.349999999999994,1,Reprobado / En riesgo
+EST-0146,Física,60,50,62,24,70,35,57.2,38.9,48.05,1,Reprobado / En riesgo
+EST-0147,Matemáticas,29,54,74,46,88,39,40.99999999999999,57.9,49.449999999999996,1,Reprobado / En riesgo
+EST-0148,Matemáticas,73,42,72,74,40,85,63.6,64.9,64.25,0,Aprobado / Sin riesgo
+EST-0149,Estadística,45,75,72,63,96,85,56.7,75.1,65.9,0,Aprobado / Sin riesgo
+EST-0150,Física,75,61,50,30,99,23,68.3,50.0,59.15,0,Aprobado / Sin riesgo
+EST-0151,Programación,66,67,92,73,100,57,68.9,79.5,74.2,0,Aprobado / Sin riesgo
+EST-0152,Estadística,29,62,71,37,38,34,43.1,37.0,40.05,1,Reprobado / En riesgo
+EST-0153,Estadística,49,87,40,96,57,69,59.5,81.6,70.55,0,Aprobado / Sin riesgo
+EST-0154,Estadística,18,69,71,66,22,41,38.6,50.300000000000004,44.45,1,Reprobado / En riesgo
+EST-0155,Programación,84,86,96,73,79,49,85.80000000000001,72.4,79.10000000000001,0,Aprobado / Sin riesgo
+EST-0156,Física,40,55,71,17,63,37,47.6,32.8,40.2,1,Reprobado / En riesgo
+EST-0157,Física,65,90,51,72,42,65,71.1,62.3,66.69999999999999,0,Aprobado / Sin riesgo
+EST-0158,Física,84,69,61,16,66,100,77.19999999999999,39.4,58.3,0,Aprobado / Sin riesgo
+EST-0159,Física,22,67,65,18,57,83,39.8,36.2,38.0,1,Reprobado / En riesgo
+EST-0160,Estadística,88,72,54,76,60,89,79.8,72.5,76.15,0,Aprobado / Sin riesgo
+EST-0161,Base de Datos,9,74,83,100,49,73,35.9,82.0,58.95,0,Aprobado / Sin riesgo
+EST-0162,Matemáticas,73,78,49,75,44,61,72.1,64.3,68.19999999999999,0,Aprobado / Sin riesgo
+EST-0163,Física,32,82,72,39,47,81,51.0,45.6,48.3,1,Reprobado / En riesgo
+EST-0164,Base de Datos,71,55,64,74,60,68,65.5,69.2,67.35,0,Aprobado / Sin riesgo
+EST-0165,Física,73,30,69,29,49,56,59.699999999999996,37.699999999999996,48.699999999999996,1,Reprobado / En riesgo
+EST-0166,Base de Datos,75,67,60,43,86,66,71.1,58.2,64.65,0,Aprobado / Sin riesgo
+EST-0167,Física,74,100,52,75,50,54,79.60000000000001,65.4,72.5,0,Aprobado / Sin riesgo
+EST-0168,Base de Datos,47,71,58,69,100,82,55.3,79.60000000000001,67.45,0,Aprobado / Sin riesgo
+EST-0169,Estadística,61,43,87,73,39,89,58.2,64.4,61.300000000000004,0,Aprobado / Sin riesgo
+EST-0170,Programación,56,54,61,74,68,50,55.9,69.8,62.849999999999994,0,Aprobado / Sin riesgo
+EST-0171,Física,66,83,48,17,41,53,69.3,27.8,48.55,1,Reprobado / En riesgo
+EST-0172,Matemáticas,86,100,68,64,52,74,88.39999999999999,61.4,74.89999999999999,0,Aprobado / Sin riesgo
+EST-0173,Matemáticas,30,37,90,46,57,47,38.1,49.4,43.75,1,Reprobado / En riesgo
+EST-0174,Programación,52,49,41,53,52,59,50.0,53.3,51.65,0,Aprobado / Sin riesgo
+EST-0175,Matemáticas,61,84,58,94,46,100,67.6,80.2,73.9,0,Aprobado / Sin riesgo
+EST-0176,Física,31,61,61,46,40,63,43.0,45.89999999999999,44.449999999999996,1,Reprobado / En riesgo
+EST-0177,Física,47,25,69,55,43,61,42.6,52.0,47.3,1,Reprobado / En riesgo
+EST-0178,Matemáticas,57,54,56,26,74,96,55.99999999999999,47.4,51.699999999999996,0,Aprobado / Sin riesgo
+EST-0179,Matemáticas,77,50,89,89,81,71,70.1,84.8,77.44999999999999,0,Aprobado / Sin riesgo
+EST-0180,Física,57,45,77,33,28,34,55.4,31.6,43.5,1,Reprobado / En riesgo
+EST-0181,Base de Datos,37,85,42,21,49,48,51.900000000000006,32.099999999999994,42.0,1,Reprobado / En riesgo
+EST-0182,Programación,25,39,80,32,30,94,34.7,37.6,36.150000000000006,1,Reprobado / En riesgo
+EST-0183,Programación,66,99,59,29,51,57,75.2,38.4,56.8,0,Aprobado / Sin riesgo
+EST-0184,Base de Datos,76,50,65,80,58,75,67.1,72.9,70.0,0,Aprobado / Sin riesgo
+EST-0185,Física,52,76,51,26,76,60,59.1,44.4,51.75,0,Aprobado / Sin riesgo
+EST-0186,Programación,90,46,89,29,74,75,76.7,47.099999999999994,61.9,0,Aprobado / Sin riesgo
+EST-0187,Matemáticas,55,69,42,2,31,73,57.900000000000006,17.799999999999997,37.85,1,Reprobado / En riesgo
+EST-0188,Base de Datos,31,44,75,48,96,19,39.3,59.49999999999999,49.39999999999999,1,Reprobado / En riesgo
+EST-0189,Física,87,86,66,40,25,72,84.6,38.7,61.65,0,Aprobado / Sin riesgo
+EST-0190,Física,37,65,39,48,46,69,45.6,49.49999999999999,47.55,1,Reprobado / En riesgo
+EST-0191,Física,49,44,33,99,27,57,45.89999999999999,73.2,59.55,0,Aprobado / Sin riesgo
+EST-0192,Base de Datos,55,47,73,56,63,100,54.400000000000006,62.5,58.45,0,Aprobado / Sin riesgo
+EST-0193,Física,61,36,69,58,65,33,54.3,57.599999999999994,55.949999999999996,0,Aprobado / Sin riesgo
+EST-0194,Base de Datos,56,82,72,24,100,32,65.4,47.6,56.5,0,Aprobado / Sin riesgo
+EST-0195,Base de Datos,70,59,67,61,65,88,66.4,64.9,65.65,0,Aprobado / Sin riesgo
+EST-0196,Física,73,81,55,94,78,50,73.6,84.8,79.19999999999999,0,Aprobado / Sin riesgo
+EST-0197,Matemáticas,61,47,66,48,42,63,57.300000000000004,47.7,52.5,0,Aprobado / Sin riesgo
+EST-0198,Física,27,49,79,16,66,67,38.8,36.1,37.45,1,Reprobado / En riesgo
+EST-0199,Base de Datos,90,71,58,63,76,39,81.1,64.5,72.8,0,Aprobado / Sin riesgo
+EST-0200,Estadística,47,50,45,29,79,81,47.7,49.199999999999996,48.45,1,Reprobado / En riesgo
+EST-0201,Estadística,88,52,76,17,52,88,75.99999999999999,34.599999999999994,55.29999999999999,0,Aprobado / Sin riesgo
+EST-0202,Estadística,40,73,75,51,28,63,53.4,45.3,49.349999999999994,1,Reprobado / En riesgo
+EST-0203,Programación,61,54,54,99,61,60,58.199999999999996,83.7,70.95,0,Aprobado / Sin riesgo
+EST-0204,Estadística,38,51,88,55,31,41,46.900000000000006,46.4,46.650000000000006,1,Reprobado / En riesgo
+EST-0205,Física,54,98,66,42,77,76,68.39999999999999,55.9,62.14999999999999,0,Aprobado / Sin riesgo
+EST-0206,Programación,71,89,69,86,57,100,76.2,78.7,77.45,0,Aprobado / Sin riesgo
+EST-0207,Matemáticas,54,53,77,56,52,66,56.0,55.800000000000004,55.900000000000006,0,Aprobado / Sin riesgo
+EST-0208,Física,70,69,64,45,77,77,69.10000000000001,57.8,63.45,0,Aprobado / Sin riesgo
+EST-0209,Programación,73,80,65,94,88,75,74.3,90.3,82.3,0,Aprobado / Sin riesgo
+EST-0210,Programación,68,65,86,66,87,89,68.89999999999999,74.60000000000001,71.75,0,Aprobado / Sin riesgo
+EST-0211,Programación,59,65,79,78,37,42,62.8,62.1,62.45,0,Aprobado / Sin riesgo
+EST-0212,Estadística,37,61,71,86,96,58,47.6,86.2,66.9,0,Aprobado / Sin riesgo
+EST-0213,Matemáticas,65,81,59,39,48,79,69.2,45.699999999999996,57.45,0,Aprobado / Sin riesgo
+EST-0214,Base de Datos,100,79,82,48,64,61,91.9,54.1,73.0,0,Aprobado / Sin riesgo
+EST-0215,Base de Datos,24,58,80,50,84,81,39.8,63.300000000000004,51.55,0,Aprobado / Sin riesgo
+EST-0216,Matemáticas,96,81,88,5,70,49,90.69999999999999,28.9,59.8,0,Aprobado / Sin riesgo
+EST-0217,Estadística,87,72,48,54,70,65,78.6,59.9,69.25,0,Aprobado / Sin riesgo
+EST-0218,Matemáticas,61,67,48,25,64,62,61.5,40.400000000000006,50.95,1,Reprobado / En riesgo
+EST-0219,Matemáticas,63,76,83,14,59,80,68.89999999999999,34.1,51.5,0,Aprobado / Sin riesgo
+EST-0220,Base de Datos,67,58,74,59,71,51,65.0,61.800000000000004,63.400000000000006,0,Aprobado / Sin riesgo
+EST-0221,Programación,49,50,91,58,60,74,53.5,60.199999999999996,56.849999999999994,0,Aprobado / Sin riesgo
+EST-0222,Programación,95,65,73,33,63,75,83.8,46.2,65.0,0,Aprobado / Sin riesgo
+EST-0223,Física,55,91,25,48,71,46,62.8,54.699999999999996,58.75,0,Aprobado / Sin riesgo
+EST-0224,Estadística,51,88,67,42,69,74,63.7,53.3,58.5,0,Aprobado / Sin riesgo
+EST-0225,Matemáticas,79,74,46,34,84,54,74.19999999999999,50.99999999999999,62.599999999999994,0,Aprobado / Sin riesgo
+EST-0226,Física,98,63,51,65,76,57,82.79999999999998,67.5,75.14999999999999,0,Aprobado / Sin riesgo
+EST-0227,Estadística,48,53,73,65,72,73,52.0,67.89999999999999,59.949999999999996,0,Aprobado / Sin riesgo
+EST-0228,Estadística,68,100,100,52,20,100,80.8,47.2,64.0,0,Aprobado / Sin riesgo
+EST-0229,Base de Datos,61,65,75,58,71,53,63.6,61.39999999999999,62.5,0,Aprobado / Sin riesgo
+EST-0230,Programación,43,79,54,100,77,100,54.9,93.1,74.0,0,Aprobado / Sin riesgo
+EST-0231,Física,50,68,43,41,80,65,54.699999999999996,55.099999999999994,54.89999999999999,0,Aprobado / Sin riesgo
+EST-0232,Estadística,52,66,16,76,82,59,52.6,76.10000000000001,64.35000000000001,0,Aprobado / Sin riesgo
+EST-0233,Base de Datos,54,47,71,100,100,58,53.6,95.8,74.7,0,Aprobado / Sin riesgo
+EST-0234,Estadística,52,88,74,55,87,89,65.0,68.0,66.5,0,Aprobado / Sin riesgo
+EST-0235,Física,46,69,80,70,53,30,56.3,60.9,58.599999999999994,0,Aprobado / Sin riesgo
+EST-0236,Matemáticas,53,56,52,57,67,76,53.8,61.9,57.849999999999994,0,Aprobado / Sin riesgo
+EST-0237,Matemáticas,85,12,63,32,70,79,60.900000000000006,48.1,54.5,0,Aprobado / Sin riesgo
+EST-0238,Matemáticas,71,39,48,38,40,77,59.099999999999994,42.5,50.8,1,Reprobado / En riesgo
+EST-0239,Programación,35,58,50,90,85,42,43.4,83.7,63.55,0,Aprobado / Sin riesgo
+EST-0240,Física,55,57,71,67,77,88,57.199999999999996,72.1,64.64999999999999,0,Aprobado / Sin riesgo
+EST-0241,Matemáticas,78,51,86,82,59,57,70.69999999999999,72.6,71.64999999999999,0,Aprobado / Sin riesgo
+EST-0242,Estadística,37,89,64,27,77,13,55.3,40.599999999999994,47.949999999999996,1,Reprobado / En riesgo
+EST-0243,Física,78,56,71,27,53,62,70.69999999999999,38.3,54.49999999999999,0,Aprobado / Sin riesgo
+EST-0244,Física,54,73,83,89,91,55,62.599999999999994,86.2,74.4,0,Aprobado / Sin riesgo
+EST-0245,Estadística,62,51,77,78,49,75,60.199999999999996,69.0,64.6,0,Aprobado / Sin riesgo
+EST-0246,Estadística,35,42,48,16,44,66,38.400000000000006,29.4,33.900000000000006,1,Reprobado / En riesgo
+EST-0247,Estadística,58,49,63,32,69,48,55.8,44.7,50.25,1,Reprobado / En riesgo
+EST-0248,Programación,91,61,68,59,76,85,79.7,66.7,73.2,0,Aprobado / Sin riesgo
+EST-0249,Base de Datos,64,60,60,74,71,63,62.4,72.0,67.2,0,Aprobado / Sin riesgo
+EST-0250,Base de Datos,73,88,65,23,100,90,76.69999999999999,52.8,64.75,0,Aprobado / Sin riesgo
+EST-0251,Física,22,58,81,64,60,60,38.699999999999996,62.4,50.55,1,Reprobado / En riesgo
+EST-0252,Base de Datos,19,71,83,10,88,62,41.0,38.6,39.8,1,Reprobado / En riesgo
+EST-0253,Programación,80,84,57,68,51,71,78.9,63.199999999999996,71.05,0,Aprobado / Sin riesgo
+EST-0254,Base de Datos,32,67,72,83,82,63,46.5,80.69999999999999,63.599999999999994,0,Aprobado / Sin riesgo
+EST-0255,Base de Datos,78,73,71,88,66,81,75.79999999999998,80.69999999999999,78.24999999999999,0,Aprobado / Sin riesgo
+EST-0256,Base de Datos,81,41,81,62,49,92,69.0,61.099999999999994,65.05,0,Aprobado / Sin riesgo
+EST-0257,Física,73,57,53,62,70,33,66.19999999999999,61.49999999999999,63.849999999999994,0,Aprobado / Sin riesgo
+EST-0258,Base de Datos,48,72,63,61,79,52,56.69999999999999,65.5,61.099999999999994,0,Aprobado / Sin riesgo
+EST-0259,Matemáticas,33,59,70,56,96,38,44.5,66.2,55.35,0,Aprobado / Sin riesgo
+EST-0260,Programación,61,61,61,59,66,63,61.00000000000001,61.5,61.25,0,Aprobado / Sin riesgo
+EST-0261,Programación,19,83,68,63,45,86,43.099999999999994,59.9,51.5,0,Aprobado / Sin riesgo
+EST-0262,Base de Datos,85,56,58,44,59,87,73.6,52.8,63.199999999999996,0,Aprobado / Sin riesgo
+EST-0263,Física,88,67,47,44,85,100,77.6,61.9,69.75,0,Aprobado / Sin riesgo
+EST-0264,Estadística,56,69,68,40,65,86,61.099999999999994,52.1,56.599999999999994,0,Aprobado / Sin riesgo
+EST-0265,Matemáticas,78,61,76,61,66,61,72.69999999999999,62.50000000000001,67.6,0,Aprobado / Sin riesgo
+EST-0266,Programación,42,40,69,37,40,47,44.1,38.900000000000006,41.5,1,Reprobado / En riesgo
+EST-0267,Programación,50,53,62,50,66,67,52.1,56.5,54.3,0,Aprobado / Sin riesgo
+EST-0268,Física,50,58,61,74,38,57,53.5,61.5,57.5,0,Aprobado / Sin riesgo
+EST-0269,Base de Datos,56,61,60,28,36,54,57.900000000000006,33.0,45.45,1,Reprobado / En riesgo
+EST-0270,Matemáticas,34,55,81,19,47,48,45.0,30.3,37.65,1,Reprobado / En riesgo
+EST-0271,Programación,98,54,92,58,57,78,84.2,59.69999999999999,71.94999999999999,0,Aprobado / Sin riesgo
+EST-0272,Física,0,78,63,96,23,86,29.7,73.1,51.4,0,Aprobado / Sin riesgo
+EST-0273,Matemáticas,72,61,98,29,66,23,71.3,39.5,55.4,0,Aprobado / Sin riesgo
+EST-0274,Base de Datos,78,100,67,90,66,68,83.5,80.6,82.05,0,Aprobado / Sin riesgo
+EST-0275,Física,34,78,47,57,71,49,48.5,60.4,54.45,0,Aprobado / Sin riesgo
+EST-0276,Matemáticas,65,48,44,63,55,55,57.8,59.8,58.8,0,Aprobado / Sin riesgo
+EST-0277,Física,61,49,57,10,68,62,57.0,32.6,44.8,1,Reprobado / En riesgo
+EST-0278,Base de Datos,48,60,91,67,72,40,55.9,65.8,60.849999999999994,0,Aprobado / Sin riesgo
+EST-0279,Matemáticas,70,85,61,62,100,85,73.6,75.69999999999999,74.64999999999999,0,Aprobado / Sin riesgo
+EST-0280,Física,67,47,59,46,52,64,60.199999999999996,49.599999999999994,54.89999999999999,0,Aprobado / Sin riesgo
+EST-0281,Base de Datos,46,46,67,68,60,66,48.1,65.39999999999999,56.75,0,Aprobado / Sin riesgo
+EST-0282,Base de Datos,51,86,80,65,91,66,64.4,72.89999999999999,68.65,0,Aprobado / Sin riesgo
+EST-0283,Estadística,29,61,97,47,84,46,45.400000000000006,58.0,51.7,0,Aprobado / Sin riesgo
+EST-0284,Física,85,62,62,73,57,57,75.8,66.6,71.19999999999999,0,Aprobado / Sin riesgo
+EST-0285,Base de Datos,55,75,77,47,73,82,63.2,58.3,60.75,0,Aprobado / Sin riesgo
+EST-0286,Física,62,58,77,69,65,99,62.3,70.8,66.55,0,Aprobado / Sin riesgo
+EST-0287,Programación,95,93,88,59,74,60,93.7,63.599999999999994,78.65,0,Aprobado / Sin riesgo
+EST-0288,Física,20,54,61,52,59,67,34.3,55.6,44.95,1,Reprobado / En riesgo
+EST-0289,Física,31,81,54,86,81,62,48.3,82.10000000000001,65.2,0,Aprobado / Sin riesgo
+EST-0290,Programación,42,69,52,66,89,62,51.1,72.5,61.8,0,Aprobado / Sin riesgo
+EST-0291,Programación,54,67,72,62,49,75,59.7,59.39999999999999,59.55,0,Aprobado / Sin riesgo
+EST-0292,Física,49,60,36,61,83,70,51.0,68.5,59.75,0,Aprobado / Sin riesgo
+EST-0293,Estadística,61,48,73,80,49,60,58.3,68.7,63.5,0,Aprobado / Sin riesgo
+EST-0294,Base de Datos,87,78,59,66,64,49,81.5,63.699999999999996,72.6,0,Aprobado / Sin riesgo
+EST-0295,Estadística,59,83,91,36,68,80,69.39999999999999,50.0,59.699999999999996,0,Aprobado / Sin riesgo
+EST-0296,Base de Datos,43,62,53,77,71,76,49.7,75.1,62.4,0,Aprobado / Sin riesgo
+EST-0297,Matemáticas,70,91,39,46,53,60,73.2,49.5,61.35,0,Aprobado / Sin riesgo
+EST-0298,Matemáticas,63,60,91,41,89,48,64.89999999999999,56.099999999999994,60.49999999999999,0,Aprobado / Sin riesgo
+EST-0299,Estadística,52,77,100,49,98,59,64.3,64.7,64.5,0,Aprobado / Sin riesgo
+EST-0300,Programación,65,66,55,97,81,75,64.3,90.0,77.15,0,Aprobado / Sin riesgo
+EST-0301,Estadística,86,58,67,40,96,39,75.7,56.699999999999996,66.2,0,Aprobado / Sin riesgo
+EST-0302,Física,66,56,75,49,56,86,63.900000000000006,54.800000000000004,59.35000000000001,0,Aprobado / Sin riesgo
+EST-0303,Programación,89,62,68,15,86,58,78.8,40.599999999999994,59.699999999999996,0,Aprobado / Sin riesgo
+EST-0304,Base de Datos,36,100,100,34,55,78,61.599999999999994,44.7,53.15,0,Aprobado / Sin riesgo
+EST-0305,Programación,84,46,64,63,90,69,70.60000000000001,71.7,71.15,0,Aprobado / Sin riesgo
+EST-0306,Programación,31,68,90,23,85,90,48.0,48.3,48.15,1,Reprobado / En riesgo
+EST-0307,Base de Datos,79,55,80,55,45,62,71.9,52.7,62.300000000000004,0,Aprobado / Sin riesgo
+EST-0308,Estadística,25,77,34,94,98,71,41.49999999999999,92.89999999999999,67.19999999999999,0,Aprobado / Sin riesgo
+EST-0309,Estadística,56,45,65,55,50,61,53.6,54.1,53.85,0,Aprobado / Sin riesgo
+EST-0310,Estadística,58,82,41,26,71,49,63.49999999999999,41.8,52.64999999999999,0,Aprobado / Sin riesgo
+EST-0311,Matemáticas,58,67,68,47,44,53,61.69999999999999,46.7,54.199999999999996,0,Aprobado / Sin riesgo
+EST-0312,Base de Datos,84,67,100,48,69,100,80.5,59.5,70.0,0,Aprobado / Sin riesgo
+EST-0313,Estadística,53,79,96,67,59,40,65.1,61.89999999999999,63.49999999999999,0,Aprobado / Sin riesgo
+EST-0314,Programación,74,100,89,28,100,83,83.30000000000001,55.099999999999994,69.2,0,Aprobado / Sin riesgo
+EST-0315,Programación,26,75,100,56,52,52,48.1,54.400000000000006,51.25,0,Aprobado / Sin riesgo
+EST-0316,Física,67,84,86,55,78,52,73.99999999999999,61.6,67.8,0,Aprobado / Sin riesgo
+EST-0317,Estadística,68,42,52,82,50,92,58.6,73.39999999999999,66.0,0,Aprobado / Sin riesgo
+EST-0318,Programación,42,64,71,29,85,52,51.5,48.1,49.8,1,Reprobado / En riesgo
+EST-0319,Estadística,68,57,80,52,84,89,65.89999999999999,65.3,65.6,0,Aprobado / Sin riesgo
+EST-0320,Programación,60,56,70,65,71,85,59.8,68.8,64.3,0,Aprobado / Sin riesgo
+EST-0321,Base de Datos,47,58,84,63,52,97,53.99999999999999,63.1,58.55,0,Aprobado / Sin riesgo
+EST-0322,Física,59,57,57,27,38,83,58.2,35.900000000000006,47.050000000000004,1,Reprobado / En riesgo
+EST-0323,Estadística,43,82,29,52,93,65,53.3,65.6,59.449999999999996,0,Aprobado / Sin riesgo
+EST-0324,Matemáticas,49,71,61,59,69,53,56.800000000000004,61.39999999999999,59.099999999999994,0,Aprobado / Sin riesgo
+EST-0325,Estadística,75,62,87,100,58,80,72.3,85.4,78.85,0,Aprobado / Sin riesgo
+EST-0326,Física,22,74,67,53,73,67,42.1,60.4,51.25,0,Aprobado / Sin riesgo
+EST-0327,Matemáticas,57,46,52,21,43,44,53.199999999999996,29.9,41.55,1,Reprobado / En riesgo
+EST-0328,Estadística,61,64,37,91,74,87,59.5,85.5,72.5,0,Aprobado / Sin riesgo
+EST-0329,Programación,47,66,60,85,37,62,54.0,68.3,61.15,0,Aprobado / Sin riesgo
+EST-0330,Programación,35,35,76,75,85,61,39.1,76.6,57.849999999999994,0,Aprobado / Sin riesgo
+EST-0331,Base de Datos,72,31,63,73,72,54,58.8,70.8,64.8,0,Aprobado / Sin riesgo
+EST-0332,Matemáticas,19,70,81,65,15,63,40.5,49.8,45.15,1,Reprobado / En riesgo
+EST-0333,Programación,77,37,58,48,40,74,63.099999999999994,48.199999999999996,55.64999999999999,0,Aprobado / Sin riesgo
+EST-0334,Física,47,25,52,43,70,82,40.900000000000006,55.0,47.95,1,Reprobado / En riesgo
+EST-0335,Programación,53,78,72,12,72,89,62.4,37.699999999999996,50.05,1,Reprobado / En riesgo
+EST-0336,Base de Datos,72,73,45,36,56,45,69.6,42.9,56.25,0,Aprobado / Sin riesgo
+EST-0337,Matemáticas,53,21,39,52,54,61,41.99999999999999,53.5,47.75,1,Reprobado / En riesgo
+EST-0338,Base de Datos,20,46,72,40,65,84,33.0,51.9,42.45,1,Reprobado / En riesgo
+EST-0339,Matemáticas,78,100,49,77,40,45,81.7,62.699999999999996,72.2,0,Aprobado / Sin riesgo
+EST-0340,Física,62,49,47,19,75,62,56.599999999999994,40.1,48.349999999999994,1,Reprobado / En riesgo
+EST-0341,Programación,11,63,62,77,49,81,31.7,68.99999999999999,50.349999999999994,1,Reprobado / En riesgo
+EST-0342,Matemáticas,65,77,37,22,41,57,65.8,31.2,48.5,1,Reprobado / En riesgo
+EST-0343,Física,68,86,62,67,76,32,72.8,66.2,69.5,0,Aprobado / Sin riesgo
+EST-0344,Base de Datos,63,60,58,43,72,64,61.599999999999994,53.8,57.699999999999996,0,Aprobado / Sin riesgo
+EST-0345,Matemáticas,7,67,30,54,57,68,27.299999999999997,56.3,41.8,1,Reprobado / En riesgo
+EST-0346,Programación,44,68,50,42,89,68,51.8,58.7,55.25,0,Aprobado / Sin riesgo
+EST-0347,Estadística,52,45,53,31,44,51,50.0,36.9,43.45,1,Reprobado / En riesgo
+EST-0348,Programación,76,70,86,80,75,100,75.19999999999999,80.5,77.85,0,Aprobado / Sin riesgo
+EST-0349,Física,54,39,100,23,73,68,54.099999999999994,42.5,48.3,1,Reprobado / En riesgo
+EST-0350,Física,81,62,63,70,52,58,73.5,63.400000000000006,68.45,0,Aprobado / Sin riesgo
+EST-0351,Base de Datos,47,76,18,65,77,86,52.8,70.69999999999999,61.74999999999999,0,Aprobado / Sin riesgo
+EST-0352,Física,55,96,44,81,50,56,66.2,69.2,67.7,0,Aprobado / Sin riesgo
+EST-0353,Base de Datos,63,60,42,41,74,38,60.0,50.599999999999994,55.3,0,Aprobado / Sin riesgo
+EST-0354,Física,77,84,67,52,78,46,78.1,59.199999999999996,68.64999999999999,0,Aprobado / Sin riesgo
+EST-0355,Estadística,90,48,99,68,64,54,78.30000000000001,65.4,71.85000000000001,0,Aprobado / Sin riesgo
+EST-0356,Estadística,65,100,75,44,34,63,76.5,42.89999999999999,59.699999999999996,0,Aprobado / Sin riesgo
+EST-0357,Física,94,73,55,22,65,91,83.8,41.800000000000004,62.8,0,Aprobado / Sin riesgo
+EST-0358,Estadística,44,63,75,89,57,79,52.8,78.4,65.6,0,Aprobado / Sin riesgo
+EST-0359,Estadística,49,74,82,18,43,73,59.8,31.0,45.4,1,Reprobado / En riesgo
+EST-0360,Programación,84,76,69,49,94,66,80.10000000000001,64.19999999999999,72.15,0,Aprobado / Sin riesgo
+EST-0361,Matemáticas,21,60,51,60,20,47,35.7,46.7,41.2,1,Reprobado / En riesgo
+EST-0362,Base de Datos,79,62,55,60,75,94,71.5,67.9,69.7,0,Aprobado / Sin riesgo
+EST-0363,Física,23,76,54,48,24,65,42.0,42.5,42.25,1,Reprobado / En riesgo
+EST-0364,Estadística,14,66,86,35,56,85,36.800000000000004,46.3,41.55,1,Reprobado / En riesgo
+EST-0365,Estadística,36,53,60,60,69,69,43.5,63.6,53.55,0,Aprobado / Sin riesgo
+EST-0366,Matemáticas,47,80,45,72,42,60,56.7,61.8,59.25,0,Aprobado / Sin riesgo
+EST-0367,Estadística,31,85,81,47,72,52,52.199999999999996,55.0,53.599999999999994,0,Aprobado / Sin riesgo
+EST-0368,Base de Datos,43,56,83,8,54,36,50.900000000000006,24.6,37.75,1,Reprobado / En riesgo
+EST-0369,Física,31,68,87,38,96,36,47.7,55.199999999999996,51.45,0,Aprobado / Sin riesgo
+EST-0370,Base de Datos,27,70,52,95,100,86,42.400000000000006,95.6,69.0,0,Aprobado / Sin riesgo
+EST-0371,Estadística,60,79,76,71,57,73,67.3,67.0,67.15,0,Aprobado / Sin riesgo
+EST-0372,Matemáticas,55,59,66,31,92,70,57.300000000000004,53.199999999999996,55.25,0,Aprobado / Sin riesgo
+EST-0373,Programación,51,67,73,57,100,65,58.0,70.69999999999999,64.35,0,Aprobado / Sin riesgo
+EST-0374,Programación,1,54,70,39,45,73,23.8,44.2,34.0,1,Reprobado / En riesgo
+EST-0375,Matemáticas,30,62,43,63,52,69,40.89999999999999,60.3,50.599999999999994,1,Reprobado / En riesgo
+EST-0376,Física,39,89,76,15,43,47,57.699999999999996,26.599999999999998,42.15,1,Reprobado / En riesgo
+EST-0377,Estadística,44,70,66,25,53,55,54.0,36.4,45.2,1,Reprobado / En riesgo
+EST-0378,Matemáticas,67,72,56,29,57,71,67.39999999999999,41.6,54.5,0,Aprobado / Sin riesgo
+EST-0379,Física,22,66,58,67,72,47,38.8,66.5,52.65,0,Aprobado / Sin riesgo
+EST-0380,Base de Datos,94,79,62,70,81,87,86.3,75.0,80.65,0,Aprobado / Sin riesgo
+EST-0381,Estadística,30,62,100,20,85,48,46.599999999999994,42.3,44.449999999999996,1,Reprobado / En riesgo
+EST-0382,Matemáticas,60,55,62,16,41,46,58.7,26.5,42.6,1,Reprobado / En riesgo
+EST-0383,Matemáticas,74,75,70,24,67,56,73.9,40.1,57.0,0,Aprobado / Sin riesgo
+EST-0384,Matemáticas,56,56,51,65,69,72,55.50000000000001,66.9,61.2,0,Aprobado / Sin riesgo
+EST-0385,Programación,75,72,89,81,77,48,75.5,76.5,76.0,0,Aprobado / Sin riesgo
+EST-0386,Programación,38,96,51,43,75,72,56.699999999999996,55.5,56.099999999999994,0,Aprobado / Sin riesgo
+EST-0387,Estadística,51,61,57,47,86,82,54.6,62.2,58.400000000000006,0,Aprobado / Sin riesgo
+EST-0388,Estadística,77,67,57,42,82,34,72.0,53.199999999999996,62.599999999999994,0,Aprobado / Sin riesgo
+EST-0389,Base de Datos,29,71,39,32,100,44,42.6,53.6,48.1,1,Reprobado / En riesgo
+EST-0390,Base de Datos,61,92,52,82,55,82,69.4,73.89999999999999,71.65,0,Aprobado / Sin riesgo
+EST-0391,Matemáticas,57,49,70,43,52,93,55.89999999999999,50.7,53.3,0,Aprobado / Sin riesgo
+EST-0392,Física,75,77,73,49,45,40,75.39999999999999,46.9,61.14999999999999,0,Aprobado / Sin riesgo
+EST-0393,Física,20,60,62,11,60,45,36.2,29.1,32.650000000000006,1,Reprobado / En riesgo
+EST-0394,Base de Datos,52,58,52,62,94,60,53.8,71.39999999999999,62.599999999999994,0,Aprobado / Sin riesgo
+EST-0395,Programación,50,100,60,11,75,59,66.0,35.0,50.5,1,Reprobado / En riesgo
+EST-0396,Programación,74,23,77,84,67,73,59.0,77.8,68.4,0,Aprobado / Sin riesgo
+EST-0397,Base de Datos,65,91,100,12,57,38,76.3,28.099999999999998,52.199999999999996,0,Aprobado / Sin riesgo
+EST-0398,Programación,45,84,95,80,85,67,61.7,80.2,70.95,0,Aprobado / Sin riesgo
+EST-0399,Física,29,25,79,61,66,78,32.8,64.2,48.5,1,Reprobado / En riesgo
+EST-0400,Física,65,71,66,9,55,57,66.89999999999999,27.599999999999998,47.24999999999999,1,Reprobado / En riesgo
+EST-0401,Estadística,7,84,100,62,43,57,39.4,55.8,47.599999999999994,1,Reprobado / En riesgo
+EST-0402,Programación,100,65,77,100,75,40,87.2,86.5,86.85,0,Aprobado / Sin riesgo
+EST-0403,Estadística,37,47,68,21,65,38,43.099999999999994,35.9,39.5,1,Reprobado / En riesgo
+EST-0404,Física,63,60,26,58,39,85,58.4,55.0,56.7,0,Aprobado / Sin riesgo
+EST-0405,Estadística,33,52,94,38,64,69,44.8,48.9,46.849999999999994,1,Reprobado / En riesgo
+EST-0406,Estadística,60,67,72,95,79,71,63.3,87.8,75.55,0,Aprobado / Sin riesgo
+EST-0407,Matemáticas,100,42,44,54,66,50,77.0,57.2,67.1,0,Aprobado / Sin riesgo
+EST-0408,Estadística,31,50,78,54,48,32,41.39999999999999,50.0,45.699999999999996,1,Reprobado / En riesgo
+EST-0409,Programación,60,67,58,1,46,78,61.89999999999999,22.2,42.05,1,Reprobado / En riesgo
+EST-0410,Programación,35,63,19,100,68,65,41.8,86.9,64.35,0,Aprobado / Sin riesgo
+EST-0411,Base de Datos,88,32,79,31,51,49,70.3,38.8,54.55,0,Aprobado / Sin riesgo
+EST-0412,Estadística,93,39,67,15,52,66,74.2,31.200000000000003,52.7,0,Aprobado / Sin riesgo
+EST-0413,Programación,86,82,76,44,42,100,83.8,49.0,66.4,0,Aprobado / Sin riesgo
+EST-0414,Estadística,51,58,52,51,43,73,53.2,50.8,52.0,0,Aprobado / Sin riesgo
+EST-0415,Física,48,59,63,66,85,65,52.8,71.6,62.199999999999996,0,Aprobado / Sin riesgo
+EST-0416,Matemáticas,87,49,59,50,36,92,72.8,50.0,61.4,0,Aprobado / Sin riesgo
+EST-0417,Programación,94,79,68,32,49,69,86.89999999999999,40.8,63.849999999999994,0,Aprobado / Sin riesgo
+EST-0418,Base de Datos,40,68,91,54,73,98,53.5,64.1,58.8,0,Aprobado / Sin riesgo
+EST-0419,Base de Datos,97,83,74,71,81,43,90.5,71.2,80.85,0,Aprobado / Sin riesgo
+EST-0420,Matemáticas,56,66,68,35,76,56,60.2,49.4,54.8,0,Aprobado / Sin riesgo
+EST-0421,Programación,36,47,60,81,73,44,41.699999999999996,74.9,58.3,0,Aprobado / Sin riesgo
+EST-0422,Programación,24,73,60,63,76,53,42.3,65.89999999999999,54.099999999999994,0,Aprobado / Sin riesgo
+EST-0423,Programación,97,63,34,43,55,55,80.5,47.8,64.15,0,Aprobado / Sin riesgo
+EST-0424,Programación,57,30,69,74,55,64,50.099999999999994,67.3,58.699999999999996,0,Aprobado / Sin riesgo
+EST-0425,Programación,41,45,91,15,48,63,47.199999999999996,29.7,38.449999999999996,1,Reprobado / En riesgo
+EST-0426,Física,22,47,100,80,39,31,37.3,62.800000000000004,50.05,1,Reprobado / En riesgo
+EST-0427,Matemáticas,30,43,56,40,32,46,36.5,38.2,37.35,1,Reprobado / En riesgo
+EST-0428,Programación,81,63,67,56,76,64,74.2,62.800000000000004,68.5,0,Aprobado / Sin riesgo
+EST-0429,Física,70,79,44,75,76,79,70.10000000000001,75.7,72.9,0,Aprobado / Sin riesgo
+EST-0430,Programación,66,88,82,83,56,86,74.2,75.19999999999999,74.69999999999999,0,Aprobado / Sin riesgo
+EST-0431,Base de Datos,61,88,54,42,80,69,68.4,56.1,62.25,0,Aprobado / Sin riesgo
+EST-0432,Matemáticas,62,53,71,50,78,61,60.199999999999996,59.5,59.849999999999994,0,Aprobado / Sin riesgo
+EST-0433,Matemáticas,54,54,58,73,75,61,54.39999999999999,72.39999999999999,63.39999999999999,0,Aprobado / Sin riesgo
+EST-0434,Estadística,79,72,50,26,48,54,74.0,35.4,54.7,0,Aprobado / Sin riesgo
+EST-0435,Matemáticas,27,81,36,52,68,51,44.1,56.699999999999996,50.4,1,Reprobado / En riesgo
+EST-0436,Matemáticas,57,81,61,35,69,58,64.6,47.5,56.05,0,Aprobado / Sin riesgo
+EST-0437,Base de Datos,100,71,71,19,59,75,88.39999999999999,36.6,62.5,0,Aprobado / Sin riesgo
+EST-0438,Base de Datos,93,69,79,58,65,35,84.4,57.8,71.1,0,Aprobado / Sin riesgo
+EST-0439,Programación,76,76,50,71,69,58,73.4,69.1,71.25,0,Aprobado / Sin riesgo
+EST-0440,Base de Datos,63,32,58,64,54,78,53.2,62.39999999999999,57.8,0,Aprobado / Sin riesgo
+EST-0441,Matemáticas,87,34,59,9,45,50,68.3,23.9,46.099999999999994,1,Reprobado / En riesgo
+EST-0442,Programación,51,68,91,47,73,67,60.1,56.8,58.45,0,Aprobado / Sin riesgo
+EST-0443,Base de Datos,56,58,86,100,45,85,59.6,82.0,70.8,0,Aprobado / Sin riesgo
+EST-0444,Programación,46,76,75,50,74,66,57.9,58.800000000000004,58.35,0,Aprobado / Sin riesgo
+EST-0445,Programación,65,53,59,91,74,100,60.8,86.8,73.8,0,Aprobado / Sin riesgo
+EST-0446,Física,43,67,59,100,26,28,51.8,70.6,61.199999999999996,0,Aprobado / Sin riesgo
+EST-0447,Programación,0,62,65,64,48,56,25.099999999999998,58.4,41.75,1,Reprobado / En riesgo
+EST-0448,Base de Datos,47,89,88,26,100,43,63.7,49.9,56.8,0,Aprobado / Sin riesgo
+EST-0449,Estadística,84,54,74,42,59,80,74.0,50.9,62.45,0,Aprobado / Sin riesgo
+EST-0450,Programación,68,83,98,96,54,68,75.49999999999999,80.6,78.04999999999998,0,Aprobado / Sin riesgo
+EST-0451,Programación,40,81,65,66,58,100,54.8,67.0,60.9,0,Aprobado / Sin riesgo
+EST-0452,Base de Datos,46,72,64,59,68,37,55.599999999999994,59.5,57.55,0,Aprobado / Sin riesgo
+EST-0453,Programación,31,78,48,38,84,53,46.8,53.3,50.05,1,Reprobado / En riesgo
+EST-0454,Estadística,39,100,65,49,89,82,59.9,64.3,62.099999999999994,0,Aprobado / Sin riesgo
+EST-0455,Estadística,42,87,64,54,60,78,57.699999999999996,58.2,57.95,0,Aprobado / Sin riesgo
+EST-0456,Física,45,74,68,86,61,57,56.0,75.60000000000001,65.80000000000001,0,Aprobado / Sin riesgo
+EST-0457,Matemáticas,13,33,86,45,67,62,26.299999999999997,53.3,39.8,1,Reprobado / En riesgo
+EST-0458,Estadística,97,100,75,63,26,53,95.69999999999999,50.89999999999999,73.29999999999998,0,Aprobado / Sin riesgo
+EST-0459,Estadística,46,43,67,55,73,100,47.2,64.9,56.050000000000004,0,Aprobado / Sin riesgo
+EST-0460,Base de Datos,29,91,76,62,25,90,52.300000000000004,53.699999999999996,53.0,0,Aprobado / Sin riesgo
+EST-0461,Base de Datos,27,74,70,36,62,77,45.4,47.9,46.65,1,Reprobado / En riesgo
+EST-0462,Base de Datos,70,55,77,57,47,68,66.2,55.099999999999994,60.65,0,Aprobado / Sin riesgo
+EST-0463,Programación,53,89,77,62,71,77,66.2,66.2,66.2,0,Aprobado / Sin riesgo
+EST-0464,Programación,71,51,81,58,84,100,66.0,70.0,68.0,0,Aprobado / Sin riesgo
+EST-0465,Matemáticas,92,83,73,31,65,80,87.39999999999999,46.099999999999994,66.75,0,Aprobado / Sin riesgo
+EST-0466,Programación,50,73,79,25,97,42,59.8,48.3,54.05,0,Aprobado / Sin riesgo
+EST-0467,Matemáticas,29,75,83,45,85,60,48.2,58.5,53.35,0,Aprobado / Sin riesgo
+EST-0468,Estadística,25,44,52,51,26,66,33.4,45.0,39.2,1,Reprobado / En riesgo
+EST-0469,Física,61,67,63,26,63,77,63.0,42.2,52.6,0,Aprobado / Sin riesgo
+EST-0470,Base de Datos,37,41,34,64,57,65,37.9,62.0,49.95,1,Reprobado / En riesgo
+EST-0471,Física,69,58,90,42,51,75,67.8,48.0,57.9,0,Aprobado / Sin riesgo
+EST-0472,Base de Datos,47,59,64,78,64,53,52.3,71.3,61.8,0,Aprobado / Sin riesgo
+EST-0473,Programación,100,52,63,45,43,54,81.89999999999999,45.3,63.599999999999994,0,Aprobado / Sin riesgo
+EST-0474,Física,66,73,44,50,73,71,65.9,59.0,62.45,0,Aprobado / Sin riesgo
+EST-0475,Estadística,28,47,56,61,35,58,36.5,52.900000000000006,44.7,1,Reprobado / En riesgo
+EST-0476,Programación,69,58,49,58,98,95,63.699999999999996,73.69999999999999,68.69999999999999,0,Aprobado / Sin riesgo
+EST-0477,Física,5,22,77,67,47,74,17.3,61.699999999999996,39.5,1,Reprobado / En riesgo
+EST-0478,Base de Datos,68,48,45,62,37,68,59.699999999999996,55.099999999999994,57.39999999999999,0,Aprobado / Sin riesgo
+EST-0479,Estadística,48,70,70,41,73,100,56.8,56.5,56.65,0,Aprobado / Sin riesgo
+EST-0480,Base de Datos,48,79,83,52,67,72,60.8,58.5,59.65,0,Aprobado / Sin riesgo
+EST-0481,Estadística,65,85,81,55,47,74,72.6,54.5,63.55,0,Aprobado / Sin riesgo
+EST-0482,Física,100,35,34,27,46,62,73.9,36.2,55.050000000000004,0,Aprobado / Sin riesgo
+EST-0483,Matemáticas,47,52,62,18,63,78,50.0,37.5,43.75,1,Reprobado / En riesgo
+EST-0484,Matemáticas,67,48,61,20,43,58,60.699999999999996,30.7,45.699999999999996,1,Reprobado / En riesgo
+EST-0485,Física,50,31,49,80,73,63,44.199999999999996,76.2,60.2,0,Aprobado / Sin riesgo
+EST-0486,Matemáticas,49,74,86,37,60,60,60.199999999999996,46.2,53.2,0,Aprobado / Sin riesgo
+EST-0487,Física,82,76,59,49,44,80,77.9,50.599999999999994,64.25,0,Aprobado / Sin riesgo
+EST-0488,Física,44,45,43,65,50,52,44.199999999999996,59.2,51.7,0,Aprobado / Sin riesgo
+EST-0489,Matemáticas,63,64,88,57,63,58,65.8,58.89999999999999,62.349999999999994,0,Aprobado / Sin riesgo
+EST-0490,Programación,53,79,73,99,71,83,62.8,89.0,75.9,0,Aprobado / Sin riesgo
+EST-0491,Base de Datos,55,68,70,39,60,79,60.4,49.3,54.849999999999994,0,Aprobado / Sin riesgo
+EST-0492,Base de Datos,71,76,62,57,70,69,71.60000000000001,62.099999999999994,66.85,0,Aprobado / Sin riesgo
+EST-0493,Base de Datos,60,51,50,7,60,100,56.3,32.2,44.25,1,Reprobado / En riesgo
+EST-0494,Programación,39,91,90,26,64,14,59.7,36.199999999999996,47.95,1,Reprobado / En riesgo
+EST-0495,Matemáticas,31,37,80,23,41,89,37.699999999999996,35.0,36.349999999999994,1,Reprobado / En riesgo
+EST-0496,Programación,77,88,68,88,78,45,79.39999999999999,80.69999999999999,80.04999999999998,0,Aprobado / Sin riesgo
+EST-0497,Base de Datos,62,35,57,41,77,72,53.4,54.9,54.15,0,Aprobado / Sin riesgo
+EST-0498,Programación,31,100,83,56,49,72,56.89999999999999,55.5,56.199999999999996,0,Aprobado / Sin riesgo
+EST-0499,Base de Datos,48,65,80,35,36,54,56.3,37.199999999999996,46.75,1,Reprobado / En riesgo
+EST-0500,Programación,80,81,69,59,61,93,79.2,63.0,71.1,0,Aprobado / Sin riesgo
+EST-0501,Estadística,35,74,75,25,49,61,50.7,35.8,43.25,1,Reprobado / En riesgo
+EST-0502,Física,45,72,46,50,59,40,53.199999999999996,51.7,52.45,0,Aprobado / Sin riesgo
+EST-0503,Base de Datos,55,53,72,59,90,32,56.1,65.6,60.849999999999994,0,Aprobado / Sin riesgo
+EST-0504,Programación,35,70,65,90,100,87,48.5,92.7,70.6,0,Aprobado / Sin riesgo
+EST-0505,Base de Datos,75,68,62,35,64,72,71.60000000000001,47.400000000000006,59.50000000000001,0,Aprobado / Sin riesgo
+EST-0506,Base de Datos,50,85,97,87,85,80,65.2,85.69999999999999,75.44999999999999,0,Aprobado / Sin riesgo
+EST-0507,Programación,70,60,82,26,58,78,68.2,40.8,54.5,0,Aprobado / Sin riesgo
+EST-0508,Matemáticas,7,100,82,65,70,51,42.400000000000006,65.1,53.75,0,Aprobado / Sin riesgo
+EST-0509,Matemáticas,56,54,69,39,62,65,56.699999999999996,48.5,52.599999999999994,0,Aprobado / Sin riesgo
+EST-0510,Matemáticas,53,36,63,50,54,57,48.89999999999999,51.900000000000006,50.4,1,Reprobado / En riesgo
+EST-0511,Matemáticas,83,56,48,48,86,91,71.39999999999999,63.699999999999996,67.55,0,Aprobado / Sin riesgo
+EST-0512,Base de Datos,85,67,76,59,55,92,78.69999999999999,61.1,69.89999999999999,0,Aprobado / Sin riesgo
+EST-0513,Matemáticas,59,59,41,88,58,70,57.199999999999996,77.19999999999999,67.19999999999999,0,Aprobado / Sin riesgo
+EST-0514,Estadística,51,87,55,70,58,48,62.199999999999996,64.2,63.2,0,Aprobado / Sin riesgo
+EST-0515,Física,50,75,72,54,58,39,59.7,53.699999999999996,56.7,0,Aprobado / Sin riesgo
+EST-0516,Estadística,85,49,89,85,96,93,74.60000000000001,89.1,81.85,0,Aprobado / Sin riesgo
+EST-0517,Estadística,76,87,81,39,56,88,79.8,49.0,64.4,0,Aprobado / Sin riesgo
+EST-0518,Base de Datos,97,40,100,74,73,96,80.19999999999999,75.9,78.05,0,Aprobado / Sin riesgo
+EST-0519,Base de Datos,62,80,55,65,50,57,66.69999999999999,59.7,63.199999999999996,0,Aprobado / Sin riesgo
+EST-0520,Matemáticas,69,51,70,52,52,77,63.699999999999996,54.5,59.099999999999994,0,Aprobado / Sin riesgo
+EST-0521,Base de Datos,87,83,67,52,24,70,83.8,45.4,64.6,0,Aprobado / Sin riesgo
+EST-0522,Programación,54,62,100,73,35,87,61.0,63.0,62.0,0,Aprobado / Sin riesgo
+EST-0523,Programación,89,85,84,75,87,76,87.30000000000001,78.69999999999999,83.0,0,Aprobado / Sin riesgo
+EST-0524,Base de Datos,72,76,68,50,80,69,72.8,60.9,66.85,0,Aprobado / Sin riesgo
+EST-0525,Estadística,43,53,58,77,28,51,47.5,59.699999999999996,53.599999999999994,0,Aprobado / Sin riesgo
+EST-0526,Base de Datos,100,37,84,47,38,68,79.5,46.400000000000006,62.95,0,Aprobado / Sin riesgo
+EST-0527,Matemáticas,73,72,59,51,69,36,71.3,54.9,63.099999999999994,0,Aprobado / Sin riesgo
+EST-0528,Estadística,78,50,55,31,73,36,67.3,44.1,55.7,0,Aprobado / Sin riesgo
+EST-0529,Matemáticas,43,12,75,11,57,48,36.9,28.499999999999996,32.699999999999996,1,Reprobado / En riesgo
+EST-0530,Base de Datos,86,67,58,69,62,51,77.5,65.1,71.3,0,Aprobado / Sin riesgo
+EST-0531,Programación,100,72,83,53,81,64,89.89999999999999,62.49999999999999,76.19999999999999,0,Aprobado / Sin riesgo
+EST-0532,Base de Datos,64,72,63,24,77,83,66.3,45.8,56.05,0,Aprobado / Sin riesgo
+EST-0533,Física,61,57,45,97,37,72,58.2,76.5,67.35,0,Aprobado / Sin riesgo
+EST-0534,Matemáticas,59,53,92,89,79,50,60.5,82.1,71.3,0,Aprobado / Sin riesgo
+EST-0535,Estadística,100,55,56,46,32,84,82.1,45.599999999999994,63.849999999999994,0,Aprobado / Sin riesgo
+EST-0536,Base de Datos,28,82,69,71,57,86,48.3,68.3,58.3,0,Aprobado / Sin riesgo
+EST-0537,Base de Datos,50,79,85,82,65,48,62.2,73.49999999999999,67.85,0,Aprobado / Sin riesgo
+EST-0538,Física,46,92,61,57,58,68,61.3,58.39999999999999,59.849999999999994,0,Aprobado / Sin riesgo
+EST-0539,Programación,54,44,65,19,84,90,52.099999999999994,45.6,48.849999999999994,1,Reprobado / En riesgo
+EST-0540,Física,41,81,51,87,70,46,54.0,77.79999999999998,65.89999999999999,0,Aprobado / Sin riesgo
+EST-0541,Matemáticas,80,61,63,30,58,57,72.6,41.1,56.849999999999994,0,Aprobado / Sin riesgo
+EST-0542,Programación,55,78,66,97,67,82,63.0,86.5,74.75,0,Aprobado / Sin riesgo
+EST-0543,Matemáticas,37,34,72,19,77,71,39.6,41.6,40.6,1,Reprobado / En riesgo
+EST-0544,Matemáticas,40,52,40,43,43,58,43.6,44.5,44.05,1,Reprobado / En riesgo
+EST-0545,Programación,50,77,57,48,65,41,58.8,52.4,55.599999999999994,0,Aprobado / Sin riesgo
+EST-0546,Programación,49,46,77,77,88,67,50.9,79.3,65.1,0,Aprobado / Sin riesgo
+EST-0547,Base de Datos,54,69,95,43,71,37,62.599999999999994,50.800000000000004,56.7,0,Aprobado / Sin riesgo
+EST-0548,Física,45,80,69,43,57,92,57.9,52.1,55.0,0,Aprobado / Sin riesgo
+EST-0549,Base de Datos,72,78,63,69,61,99,72.89999999999999,69.60000000000001,71.25,0,Aprobado / Sin riesgo
+EST-0550,Base de Datos,59,70,47,45,89,70,61.1,60.7,60.900000000000006,0,Aprobado / Sin riesgo
+EST-0551,Matemáticas,47,80,57,33,68,70,57.900000000000006,47.2,52.550000000000004,0,Aprobado / Sin riesgo
+EST-0552,Física,63,63,71,54,99,80,63.8,70.1,66.94999999999999,0,Aprobado / Sin riesgo
+EST-0553,Programación,64,73,88,39,50,82,69.1,46.6,57.849999999999994,0,Aprobado / Sin riesgo
+EST-0554,Física,60,40,69,29,63,46,54.9,40.9,47.9,1,Reprobado / En riesgo
+EST-0555,Estadística,81,88,49,53,84,78,79.9,64.8,72.35,0,Aprobado / Sin riesgo
+EST-0556,Física,55,51,62,79,36,63,54.5,64.5,59.5,0,Aprobado / Sin riesgo
+EST-0557,Física,63,92,64,47,84,76,71.8,61.0,66.4,0,Aprobado / Sin riesgo
+EST-0558,Base de Datos,72,54,68,60,68,87,66.19999999999999,65.1,65.64999999999999,0,Aprobado / Sin riesgo
+EST-0559,Física,40,76,50,22,40,63,51.8,31.5,41.65,1,Reprobado / En riesgo
+EST-0560,Matemáticas,69,35,88,69,38,97,60.7,62.5,61.6,0,Aprobado / Sin riesgo
+EST-0561,Programación,50,81,71,43,100,66,61.4,62.4,61.9,0,Aprobado / Sin riesgo
+EST-0562,Física,46,67,45,33,83,68,52.199999999999996,51.5,51.849999999999994,0,Aprobado / Sin riesgo
+EST-0563,Matemáticas,44,27,79,32,81,80,42.4,51.5,46.95,1,Reprobado / En riesgo
+EST-0564,Física,29,59,56,53,64,61,40.699999999999996,57.1,48.9,1,Reprobado / En riesgo
+EST-0565,Matemáticas,23,87,53,79,66,100,45.2,77.2,61.2,0,Aprobado / Sin riesgo
+EST-0566,Física,9,25,56,39,60,62,18.5,47.6,33.05,1,Reprobado / En riesgo
+EST-0567,Base de Datos,57,88,34,55,55,55,63.99999999999999,55.0,59.5,0,Aprobado / Sin riesgo
+EST-0568,Estadística,64,49,54,57,68,56,58.49999999999999,60.199999999999996,59.349999999999994,0,Aprobado / Sin riesgo
+EST-0569,Programación,33,38,82,47,80,75,39.400000000000006,59.7,49.550000000000004,1,Reprobado / En riesgo
+EST-0570,Programación,100,84,74,85,60,84,92.60000000000001,77.4,85.0,0,Aprobado / Sin riesgo
+EST-0571,Estadística,73,83,73,49,43,100,75.99999999999999,52.3,64.14999999999999,0,Aprobado / Sin riesgo
+EST-0572,Matemáticas,97,65,69,76,75,33,84.6,71.39999999999999,78.0,0,Aprobado / Sin riesgo
+EST-0573,Física,29,39,53,76,44,69,34.4,65.7,50.05,1,Reprobado / En riesgo
+EST-0574,Base de Datos,80,76,96,44,69,76,80.4,54.699999999999996,67.55,0,Aprobado / Sin riesgo
+EST-0575,Física,55,61,58,72,48,50,57.099999999999994,62.599999999999994,59.849999999999994,0,Aprobado / Sin riesgo
+EST-0576,Matemáticas,60,44,61,42,69,33,55.300000000000004,49.199999999999996,52.25,0,Aprobado / Sin riesgo
+EST-0577,Física,41,39,83,42,43,60,44.599999999999994,44.1,44.349999999999994,1,Reprobado / En riesgo
+EST-0578,Estadística,60,37,84,85,76,89,55.5,82.7,69.1,0,Aprobado / Sin riesgo
+EST-0579,Base de Datos,81,43,84,59,73,91,69.9,66.39999999999999,68.15,0,Aprobado / Sin riesgo
+EST-0580,Base de Datos,72,49,85,48,31,69,66.39999999999999,44.99999999999999,55.69999999999999,0,Aprobado / Sin riesgo
+EST-0581,Física,16,77,88,52,39,33,41.5,46.199999999999996,43.849999999999994,1,Reprobado / En riesgo
+EST-0582,Programación,29,39,56,59,52,81,34.699999999999996,59.1,46.9,1,Reprobado / En riesgo
+EST-0583,Programación,54,82,82,88,65,71,65.2,79.39999999999999,72.3,0,Aprobado / Sin riesgo
+EST-0584,Estadística,67,49,77,63,42,42,62.599999999999994,54.6,58.599999999999994,0,Aprobado / Sin riesgo
+EST-0585,Programación,77,78,51,46,72,68,74.69999999999999,56.0,65.35,0,Aprobado / Sin riesgo
+EST-0586,Física,39,49,43,54,61,48,42.39999999999999,55.5,48.949999999999996,1,Reprobado / En riesgo
+EST-0587,Matemáticas,34,76,53,30,30,81,48.5,35.1,41.8,1,Reprobado / En riesgo
+EST-0588,Matemáticas,42,67,65,63,35,43,51.8,52.599999999999994,52.199999999999996,0,Aprobado / Sin riesgo
+EST-0589,Estadística,39,65,80,64,77,54,50.9,66.9,58.900000000000006,0,Aprobado / Sin riesgo
+EST-0590,Matemáticas,38,62,94,27,46,67,50.8,36.7,43.75,1,Reprobado / En riesgo
+EST-0591,Programación,77,61,67,55,96,60,71.2,67.8,69.5,0,Aprobado / Sin riesgo
+EST-0592,Estadística,31,35,57,76,78,100,34.8,79.0,56.9,0,Aprobado / Sin riesgo
+EST-0593,Matemáticas,62,38,72,45,36,76,55.8,45.4,50.599999999999994,1,Reprobado / En riesgo
+EST-0594,Base de Datos,59,49,51,52,72,73,55.199999999999996,60.099999999999994,57.64999999999999,0,Aprobado / Sin riesgo
+EST-0595,Matemáticas,48,67,66,71,44,79,55.49999999999999,63.699999999999996,59.599999999999994,0,Aprobado / Sin riesgo
+EST-0596,Matemáticas,31,55,90,43,68,72,44.099999999999994,53.400000000000006,48.75,1,Reprobado / En riesgo
+EST-0597,Física,22,56,60,48,67,74,36.0,56.29999999999999,46.14999999999999,1,Reprobado / En riesgo
+EST-0598,Física,39,54,62,32,49,40,45.8,37.9,41.849999999999994,1,Reprobado / En riesgo
+EST-0599,Matemáticas,74,65,40,7,39,93,67.9,25.2,46.550000000000004,1,Reprobado / En riesgo
+EST-0600,Programación,66,38,60,48,100,65,57.0,65.3,61.15,0,Aprobado / Sin riesgo
+EST-0601,Matemáticas,32,58,63,47,77,76,42.89999999999999,58.9,50.89999999999999,1,Reprobado / En riesgo
+EST-0602,Base de Datos,75,45,84,63,59,62,66.9,61.7,64.30000000000001,0,Aprobado / Sin riesgo
+EST-0603,Base de Datos,53,100,88,42,81,80,70.6,57.5,64.05,0,Aprobado / Sin riesgo
+EST-0604,Física,46,67,56,42,76,23,53.3,50.3,51.8,0,Aprobado / Sin riesgo
+EST-0605,Matemáticas,60,60,53,36,49,63,59.3,42.599999999999994,50.949999999999996,1,Reprobado / En riesgo
+EST-0606,Física,71,91,47,76,72,45,74.60000000000001,71.7,73.15,0,Aprobado / Sin riesgo
+EST-0607,Física,58,24,56,51,29,76,47.6,46.9,47.25,1,Reprobado / En riesgo
+EST-0608,Programación,57,92,68,24,63,54,68.6,38.699999999999996,53.64999999999999,0,Aprobado / Sin riesgo
+EST-0609,Matemáticas,59,61,55,71,33,68,59.2,59.3,59.25,0,Aprobado / Sin riesgo
+EST-0610,Base de Datos,96,59,69,75,66,84,82.2,73.2,77.7,0,Aprobado / Sin riesgo
+EST-0611,Programación,79,77,100,79,76,62,80.5,76.4,78.45,0,Aprobado / Sin riesgo
+EST-0612,Física,55,54,68,26,91,46,56.0,47.5,51.75,0,Aprobado / Sin riesgo
+EST-0613,Física,11,49,73,94,70,64,28.599999999999998,83.80000000000001,56.2,0,Aprobado / Sin riesgo
+EST-0614,Matemáticas,54,69,88,100,72,60,61.89999999999999,87.6,74.75,0,Aprobado / Sin riesgo
+EST-0615,Matemáticas,64,50,41,42,79,65,57.5,55.4,56.45,0,Aprobado / Sin riesgo
+EST-0616,Estadística,81,83,84,76,41,32,81.9,61.1,71.5,0,Aprobado / Sin riesgo
+EST-0617,Base de Datos,94,74,80,38,38,71,86.6,41.300000000000004,63.95,0,Aprobado / Sin riesgo
+EST-0618,Matemáticas,60,35,87,25,85,67,55.2,47.2,51.2,0,Aprobado / Sin riesgo
+EST-0619,Base de Datos,50,47,99,18,48,96,54.0,34.8,44.4,1,Reprobado / En riesgo
+EST-0620,Programación,47,78,74,72,43,85,58.99999999999999,64.6,61.8,0,Aprobado / Sin riesgo
+EST-0621,Base de Datos,24,54,99,59,78,75,40.5,66.3,53.4,0,Aprobado / Sin riesgo
+EST-0622,Física,32,32,71,0,57,57,35.9,22.799999999999997,29.349999999999998,1,Reprobado / En riesgo
+EST-0623,Programación,76,76,85,60,84,92,76.9,70.4,73.65,0,Aprobado / Sin riesgo
+EST-0624,Física,49,70,73,51,61,59,57.7,54.8,56.25,0,Aprobado / Sin riesgo
+EST-0625,Estadística,76,85,71,39,59,61,78.19999999999999,47.199999999999996,62.69999999999999,0,Aprobado / Sin riesgo
+EST-0626,Estadística,40,57,65,73,74,97,47.599999999999994,75.7,61.65,0,Aprobado / Sin riesgo
+EST-0627,Estadística,39,80,100,55,59,82,57.4,58.900000000000006,58.150000000000006,0,Aprobado / Sin riesgo
+EST-0628,Base de Datos,66,59,66,15,79,45,63.9,37.2,50.55,1,Reprobado / En riesgo
+EST-0629,Física,62,53,74,17,37,59,60.49999999999999,27.199999999999996,43.849999999999994,1,Reprobado / En riesgo
+EST-0630,Matemáticas,67,36,58,73,86,65,56.8,76.1,66.44999999999999,0,Aprobado / Sin riesgo
+EST-0631,Estadística,61,89,43,49,55,78,67.6,53.7,60.65,0,Aprobado / Sin riesgo
+EST-0632,Matemáticas,55,46,70,34,52,76,53.8,43.6,48.7,1,Reprobado / En riesgo
+EST-0633,Base de Datos,33,71,79,59,81,68,49.0,66.5,57.75,0,Aprobado / Sin riesgo
+EST-0634,Estadística,83,61,80,38,34,19,76.1,34.9,55.5,0,Aprobado / Sin riesgo
+EST-0635,Estadística,79,66,58,46,62,49,73.0,51.099999999999994,62.05,0,Aprobado / Sin riesgo
+EST-0636,Estadística,45,39,71,92,73,48,45.800000000000004,81.89999999999999,63.849999999999994,0,Aprobado / Sin riesgo
+EST-0637,Base de Datos,50,80,28,71,31,88,56.8,60.7,58.75,0,Aprobado / Sin riesgo
+EST-0638,Programación,74,70,73,47,48,77,72.7,50.3,61.5,0,Aprobado / Sin riesgo
+EST-0639,Programación,36,56,45,47,61,97,42.9,56.2,49.55,1,Reprobado / En riesgo
+EST-0640,Física,24,80,35,36,51,71,41.9,44.0,42.95,1,Reprobado / En riesgo
+EST-0641,Matemáticas,47,77,76,36,67,72,58.9,48.9,53.9,0,Aprobado / Sin riesgo
+EST-0642,Estadística,64,57,93,91,52,60,64.8,76.2,70.5,0,Aprobado / Sin riesgo
+EST-0643,Base de Datos,3,97,70,83,11,55,37.9,58.599999999999994,48.25,1,Reprobado / En riesgo
+EST-0644,Base de Datos,67,52,71,58,60,70,62.9,59.8,61.349999999999994,0,Aprobado / Sin riesgo
+EST-0645,Estadística,66,55,84,67,51,88,64.5,64.3,64.4,0,Aprobado / Sin riesgo
+EST-0646,Programación,76,100,62,75,81,47,81.8,74.0,77.9,0,Aprobado / Sin riesgo
+EST-0647,Estadística,76,77,77,8,44,47,76.4,22.7,49.550000000000004,1,Reprobado / En riesgo
+EST-0648,Física,26,100,60,30,76,73,51.6,48.099999999999994,49.849999999999994,1,Reprobado / En riesgo
+EST-0649,Programación,63,68,76,81,60,53,65.8,71.89999999999999,68.85,0,Aprobado / Sin riesgo
+EST-0650,Matemáticas,83,57,69,53,48,57,73.8,51.9,62.849999999999994,0,Aprobado / Sin riesgo
+EST-0651,Matemáticas,78,75,69,50,61,69,76.2,55.199999999999996,65.7,0,Aprobado / Sin riesgo
+EST-0652,Base de Datos,49,59,51,81,74,69,52.199999999999996,77.7,64.95,0,Aprobado / Sin riesgo
+EST-0653,Matemáticas,52,48,87,49,52,72,54.3,52.2,53.25,0,Aprobado / Sin riesgo
+EST-0654,Matemáticas,56,78,54,64,83,89,62.4,72.2,67.3,0,Aprobado / Sin riesgo
+EST-0655,Matemáticas,33,81,60,74,62,66,50.1,69.6,59.849999999999994,0,Aprobado / Sin riesgo
+EST-0656,Programación,65,88,85,81,53,73,73.9,71.8,72.85,0,Aprobado / Sin riesgo
+EST-0657,Matemáticas,58,57,66,51,78,69,58.49999999999999,60.9,59.699999999999996,0,Aprobado / Sin riesgo
+EST-0658,Matemáticas,26,68,80,25,90,90,44.0,51.0,47.5,1,Reprobado / En riesgo
+EST-0659,Matemáticas,34,74,49,30,85,63,47.49999999999999,49.8,48.64999999999999,1,Reprobado / En riesgo
+EST-0660,Matemáticas,60,28,55,78,43,67,49.9,66.39999999999999,58.14999999999999,0,Aprobado / Sin riesgo
+EST-0661,Base de Datos,75,72,65,25,57,61,73.1,38.199999999999996,55.64999999999999,0,Aprobado / Sin riesgo
+EST-0662,Matemáticas,74,40,78,72,61,66,64.2,68.1,66.15,0,Aprobado / Sin riesgo
+EST-0663,Matemáticas,62,59,77,25,62,41,62.599999999999994,37.699999999999996,50.14999999999999,1,Reprobado / En riesgo
+EST-0664,Programación,62,83,81,52,90,56,70.19999999999999,63.800000000000004,67.0,0,Aprobado / Sin riesgo
+EST-0665,Base de Datos,60,93,78,23,63,45,71.7,37.199999999999996,54.45,0,Aprobado / Sin riesgo
+EST-0666,Matemáticas,54,74,81,94,59,72,62.699999999999996,81.3,72.0,0,Aprobado / Sin riesgo
+EST-0667,Programación,90,64,91,70,76,63,82.3,71.1,76.69999999999999,0,Aprobado / Sin riesgo
+EST-0668,Programación,100,65,62,77,70,78,85.7,74.99999999999999,80.35,0,Aprobado / Sin riesgo
+EST-0669,Programación,32,70,54,79,45,94,45.6,70.3,57.95,0,Aprobado / Sin riesgo
+EST-0670,Física,78,51,50,0,43,59,67.1,18.8,42.949999999999996,1,Reprobado / En riesgo
+EST-0671,Estadística,27,69,54,70,44,81,42.3,63.300000000000004,52.8,0,Aprobado / Sin riesgo
+EST-0672,Estadística,83,46,60,64,64,98,69.6,67.39999999999999,68.5,0,Aprobado / Sin riesgo
+EST-0673,Estadística,13,71,41,27,79,64,33.2,46.3,39.75,1,Reprobado / En riesgo
+EST-0674,Matemáticas,44,66,65,61,67,60,52.7,62.7,57.7,0,Aprobado / Sin riesgo
+EST-0675,Base de Datos,40,50,49,64,100,72,43.9,75.60000000000001,59.75,0,Aprobado / Sin riesgo
+EST-0676,Física,7,79,45,87,52,64,32.4,74.2,53.3,0,Aprobado / Sin riesgo
+EST-0677,Base de Datos,66,88,83,41,35,57,74.3,40.8,57.55,0,Aprobado / Sin riesgo
+EST-0678,Matemáticas,36,50,56,56,43,72,42.199999999999996,53.7,47.95,1,Reprobado / En riesgo
+EST-0679,Matemáticas,7,98,91,33,62,58,42.7,44.2,43.45,1,Reprobado / En riesgo
+EST-0680,Física,67,46,61,52,66,55,60.099999999999994,56.5,58.3,0,Aprobado / Sin riesgo
+EST-0681,Programación,35,58,66,20,45,80,45.0,33.5,39.25,1,Reprobado / En riesgo
+EST-0682,Base de Datos,48,64,65,50,33,67,54.5,46.6,50.55,1,Reprobado / En riesgo
+EST-0683,Física,42,62,83,47,47,90,52.099999999999994,51.3,51.699999999999996,0,Aprobado / Sin riesgo
+EST-0684,Base de Datos,62,44,61,59,66,79,56.49999999999999,63.1,59.8,0,Aprobado / Sin riesgo
+EST-0685,Base de Datos,46,68,100,34,70,64,58.0,47.8,52.9,0,Aprobado / Sin riesgo
+EST-0686,Matemáticas,96,49,52,24,62,65,77.5,39.5,58.5,0,Aprobado / Sin riesgo
+EST-0687,Base de Datos,77,58,67,65,66,57,70.3,64.5,67.4,0,Aprobado / Sin riesgo
+EST-0688,Base de Datos,92,78,44,23,75,87,83.0,45.0,64.0,0,Aprobado / Sin riesgo
+EST-0689,Matemáticas,85,56,75,0,65,36,75.3,23.1,49.2,1,Reprobado / En riesgo
+EST-0690,Estadística,57,54,58,36,40,42,56.19999999999999,37.8,46.99999999999999,1,Reprobado / En riesgo
+EST-0691,Matemáticas,54,37,50,58,50,37,48.5,53.5,51.0,0,Aprobado / Sin riesgo
+EST-0692,Estadística,20,86,63,53,54,45,44.099999999999994,52.5,48.3,1,Reprobado / En riesgo
+EST-0693,Estadística,31,75,39,28,50,37,44.99999999999999,35.5,40.25,1,Reprobado / En riesgo
+EST-0694,Estadística,32,48,72,57,31,41,40.8,47.599999999999994,44.199999999999996,1,Reprobado / En riesgo
+EST-0695,Base de Datos,53,65,73,94,44,93,58.599999999999994,78.89999999999999,68.75,0,Aprobado / Sin riesgo
+EST-0696,Programación,69,84,80,75,56,97,74.6,71.5,73.05,0,Aprobado / Sin riesgo
+EST-0697,Base de Datos,53,100,62,37,79,72,68.0,53.1,60.55,0,Aprobado / Sin riesgo
+EST-0698,Estadística,17,59,68,38,76,24,34.7,48.0,41.35,1,Reprobado / En riesgo
+EST-0699,Base de Datos,87,100,74,100,44,69,89.6,80.10000000000001,84.85,0,Aprobado / Sin riesgo
+EST-0700,Programación,90,44,100,47,52,68,77.2,50.599999999999994,63.9,0,Aprobado / Sin riesgo
+EST-0701,Estadística,53,70,48,52,60,82,57.599999999999994,57.400000000000006,57.5,0,Aprobado / Sin riesgo
+EST-0702,Base de Datos,75,55,79,63,76,100,69.4,70.6,70.0,0,Aprobado / Sin riesgo
+EST-0703,Estadística,39,68,45,46,80,64,48.3,57.99999999999999,53.14999999999999,0,Aprobado / Sin riesgo
+EST-0704,Estadística,42,83,72,58,94,82,57.3,71.2,64.25,0,Aprobado / Sin riesgo
+EST-0705,Base de Datos,64,76,49,49,90,37,66.10000000000001,60.1,63.10000000000001,0,Aprobado / Sin riesgo
+EST-0706,Programación,62,77,70,33,38,85,67.3,39.7,53.5,0,Aprobado / Sin riesgo
+EST-0707,Programación,31,62,50,90,48,78,42.199999999999996,76.2,59.2,0,Aprobado / Sin riesgo
+EST-0708,Física,72,51,77,48,20,72,66.19999999999999,42.0,54.099999999999994,0,Aprobado / Sin riesgo
+EST-0709,Programación,81,87,85,52,62,59,83.2,55.699999999999996,69.45,0,Aprobado / Sin riesgo
+EST-0710,Física,35,46,55,85,28,61,40.3,65.5,52.9,0,Aprobado / Sin riesgo
+EST-0711,Estadística,39,47,65,31,76,85,44.0,49.9,46.95,1,Reprobado / En riesgo
+EST-0712,Matemáticas,40,21,17,99,55,82,32.0,84.10000000000001,58.050000000000004,0,Aprobado / Sin riesgo
+EST-0713,Física,84,56,72,25,60,65,74.4,39.5,56.95,0,Aprobado / Sin riesgo
+EST-0714,Estadística,56,51,63,72,68,93,55.2,72.89999999999999,64.05,0,Aprobado / Sin riesgo
+EST-0715,Base de Datos,73,72,75,33,69,66,72.89999999999999,47.1,60.0,0,Aprobado / Sin riesgo
+EST-0716,Base de Datos,68,61,67,65,75,45,65.8,66.0,65.9,0,Aprobado / Sin riesgo
+EST-0717,Estadística,80,77,81,39,60,80,79.19999999999999,49.4,64.3,0,Aprobado / Sin riesgo
+EST-0718,Física,76,86,54,42,81,41,76.80000000000001,53.6,65.2,0,Aprobado / Sin riesgo
+EST-0719,Física,82,76,65,31,66,63,78.5,44.7,61.6,0,Aprobado / Sin riesgo
+EST-0720,Matemáticas,59,57,58,36,72,67,58.3,49.9,54.099999999999994,0,Aprobado / Sin riesgo
+EST-0721,Base de Datos,90,79,49,33,76,46,82.60000000000001,47.2,64.9,0,Aprobado / Sin riesgo
+EST-0722,Estadística,27,67,78,58,64,69,44.099999999999994,60.9,52.5,0,Aprobado / Sin riesgo
+EST-0723,Física,5,18,46,50,65,53,13.0,54.8,33.9,1,Reprobado / En riesgo
+EST-0724,Base de Datos,16,63,80,74,60,70,36.5,69.4,52.95,0,Aprobado / Sin riesgo
+EST-0725,Física,62,42,65,53,59,38,56.3,53.3,54.8,0,Aprobado / Sin riesgo
+EST-0726,Programación,34,83,85,34,53,73,53.8,43.599999999999994,48.699999999999996,1,Reprobado / En riesgo
+EST-0727,Estadística,18,41,74,32,59,66,30.5,43.5,37.0,1,Reprobado / En riesgo
+EST-0728,Estadística,67,46,64,57,79,68,60.39999999999999,64.69999999999999,62.54999999999999,0,Aprobado / Sin riesgo
+EST-0729,Matemáticas,81,50,66,70,28,64,70.2,56.8,63.5,0,Aprobado / Sin riesgo
+EST-0730,Programación,54,60,94,24,17,54,59.8,24.9,42.349999999999994,1,Reprobado / En riesgo
+EST-0731,Estadística,53,71,65,54,71,41,59.599999999999994,57.800000000000004,58.7,0,Aprobado / Sin riesgo
+EST-0732,Matemáticas,76,86,56,55,86,70,77.0,65.8,71.4,0,Aprobado / Sin riesgo
+EST-0733,Estadística,79,72,71,63,100,87,76.1,76.5,76.3,0,Aprobado / Sin riesgo
+EST-0734,Física,35,29,58,63,73,80,35.5,67.69999999999999,51.599999999999994,0,Aprobado / Sin riesgo
+EST-0735,Matemáticas,56,90,90,52,80,83,69.6,63.5,66.55,0,Aprobado / Sin riesgo
+EST-0736,Base de Datos,62,77,56,87,78,68,65.89999999999999,82.39999999999999,74.14999999999999,0,Aprobado / Sin riesgo
+EST-0737,Matemáticas,67,77,59,53,53,54,69.2,53.099999999999994,61.15,0,Aprobado / Sin riesgo
+EST-0738,Programación,100,67,38,33,17,63,83.89999999999999,31.2,57.55,0,Aprobado / Sin riesgo
+EST-0739,Base de Datos,46,26,85,69,42,56,43.9,59.6,51.75,0,Aprobado / Sin riesgo
+EST-0740,Programación,19,38,76,39,61,71,30.400000000000002,48.800000000000004,39.6,1,Reprobado / En riesgo
+EST-0741,Estadística,32,60,66,49,66,37,43.800000000000004,52.900000000000006,48.35000000000001,1,Reprobado / En riesgo
+EST-0742,Programación,87,56,78,98,44,79,76.8,79.9,78.35,0,Aprobado / Sin riesgo
+EST-0743,Física,52,66,71,78,34,61,58.1,63.1,60.6,0,Aprobado / Sin riesgo
+EST-0744,Base de Datos,39,70,73,67,82,48,51.7,69.6,60.65,0,Aprobado / Sin riesgo
+EST-0745,Base de Datos,78,100,56,66,77,64,82.39999999999999,69.10000000000001,75.75,0,Aprobado / Sin riesgo
+EST-0746,Estadística,76,75,88,49,74,44,76.89999999999999,55.99999999999999,66.44999999999999,0,Aprobado / Sin riesgo
+EST-0747,Estadística,68,52,59,78,61,80,62.3,73.1,67.69999999999999,0,Aprobado / Sin riesgo
+EST-0748,Programación,37,47,90,59,59,100,45.3,63.099999999999994,54.199999999999996,0,Aprobado / Sin riesgo
+EST-0749,Matemáticas,53,86,82,47,62,39,65.8,50.699999999999996,58.25,0,Aprobado / Sin riesgo
+EST-0750,Física,12,42,87,55,59,59,28.5,56.6,42.55,1,Reprobado / En riesgo
+EST-0751,Física,65,63,27,29,26,37,60.6,28.9,44.75,1,Reprobado / En riesgo
+EST-0752,Programación,53,49,74,100,31,56,53.9,74.89999999999999,64.39999999999999,0,Aprobado / Sin riesgo
+EST-0753,Base de Datos,91,53,50,34,94,73,75.5,55.89999999999999,65.69999999999999,0,Aprobado / Sin riesgo
+EST-0754,Matemáticas,41,47,78,58,82,58,46.5,65.19999999999999,55.849999999999994,0,Aprobado / Sin riesgo
+EST-0755,Estadística,81,66,25,41,56,61,70.9,47.5,59.2,0,Aprobado / Sin riesgo
+EST-0756,Base de Datos,69,77,73,59,61,63,71.8,60.0,65.9,0,Aprobado / Sin riesgo
+EST-0757,Matemáticas,35,73,62,43,70,62,49.1,53.0,51.05,0,Aprobado / Sin riesgo
+EST-0758,Matemáticas,59,91,36,2,68,69,66.3,28.5,47.4,1,Reprobado / En riesgo
+EST-0759,Física,44,50,58,68,31,66,47.2,56.699999999999996,51.95,0,Aprobado / Sin riesgo
+EST-0760,Programación,42,68,67,13,80,87,52.3,40.5,46.4,1,Reprobado / En riesgo
+EST-0761,Base de Datos,58,99,96,62,78,39,74.1,64.5,69.3,0,Aprobado / Sin riesgo
+EST-0762,Base de Datos,100,71,78,72,65,84,89.1,71.1,80.1,0,Aprobado / Sin riesgo
+EST-0763,Base de Datos,100,59,93,61,63,81,87.0,63.6,75.3,0,Aprobado / Sin riesgo
+EST-0764,Física,24,53,67,26,30,50,37.0,29.6,33.3,1,Reprobado / En riesgo
+EST-0765,Estadística,48,42,54,52,70,39,46.8,56.1,51.45,0,Aprobado / Sin riesgo
+EST-0766,Matemáticas,42,75,52,21,25,71,52.900000000000006,27.200000000000003,40.050000000000004,1,Reprobado / En riesgo
+EST-0767,Física,55,82,74,46,67,47,65.0,52.4,58.7,0,Aprobado / Sin riesgo
+EST-0768,Base de Datos,26,78,75,26,65,57,46.5,40.800000000000004,43.650000000000006,1,Reprobado / En riesgo
+EST-0769,Física,100,54,82,27,50,73,84.4,38.5,61.45,0,Aprobado / Sin riesgo
+EST-0770,Matemáticas,34,69,75,11,41,70,48.599999999999994,25.9,37.25,1,Reprobado / En riesgo
+EST-0771,Física,36,82,66,56,71,36,52.8,58.50000000000001,55.650000000000006,0,Aprobado / Sin riesgo
+EST-0772,Base de Datos,14,65,65,30,66,71,34.4,44.9,39.65,1,Reprobado / En riesgo
+EST-0773,Estadística,87,60,73,76,74,95,77.49999999999999,77.3,77.39999999999999,0,Aprobado / Sin riesgo
+EST-0774,Programación,62,93,42,95,97,74,69.3,93.5,81.4,0,Aprobado / Sin riesgo
+EST-0775,Matemáticas,53,53,72,53,51,60,54.9,53.099999999999994,54.0,0,Aprobado / Sin riesgo
+EST-0776,Base de Datos,76,78,64,32,53,77,75.4,42.8,59.1,0,Aprobado / Sin riesgo
+EST-0777,Física,50,80,60,55,54,50,60.0,54.2,57.1,0,Aprobado / Sin riesgo
+EST-0778,Matemáticas,15,81,97,38,52,74,43.0,45.8,44.4,1,Reprobado / En riesgo
+EST-0779,Base de Datos,55,20,70,31,74,98,46.0,50.599999999999994,48.3,1,Reprobado / En riesgo
+EST-0780,Programación,29,81,62,63,69,70,47.900000000000006,65.5,56.7,0,Aprobado / Sin riesgo
+EST-0781,Física,85,89,57,60,48,84,83.4,58.8,71.1,0,Aprobado / Sin riesgo
+EST-0782,Programación,36,51,73,73,99,89,44.2,82.4,63.300000000000004,0,Aprobado / Sin riesgo
+EST-0783,Física,81,67,58,30,94,81,74.5,54.300000000000004,64.4,0,Aprobado / Sin riesgo
+EST-0784,Física,42,51,58,94,38,56,46.3,73.39999999999999,59.849999999999994,0,Aprobado / Sin riesgo
+EST-0785,Estadística,68,47,79,71,78,73,62.8,73.3,68.05,0,Aprobado / Sin riesgo
+EST-0786,Estadística,27,56,75,47,75,93,40.5,60.0,50.25,1,Reprobado / En riesgo
+EST-0787,Física,13,55,50,40,44,49,29.3,42.1,35.7,1,Reprobado / En riesgo
+EST-0788,Estadística,47,54,58,38,47,63,50.2,43.2,46.7,1,Reprobado / En riesgo
+EST-0789,Física,83,74,55,63,63,60,77.5,62.699999999999996,70.1,0,Aprobado / Sin riesgo
+EST-0790,Estadística,32,93,65,27,43,61,53.599999999999994,35.2,44.4,1,Reprobado / En riesgo
+EST-0791,Base de Datos,67,95,66,49,77,38,75.29999999999998,56.3,65.79999999999998,0,Aprobado / Sin riesgo
+EST-0792,Estadística,46,56,81,25,55,74,52.5,38.9,45.7,1,Reprobado / En riesgo
+EST-0793,Programación,54,70,65,63,55,77,59.9,62.0,60.95,0,Aprobado / Sin riesgo
+EST-0794,Programación,20,90,62,51,62,84,45.2,57.599999999999994,51.4,0,Aprobado / Sin riesgo
+EST-0795,Programación,64,89,62,100,79,83,71.3,92.0,81.65,0,Aprobado / Sin riesgo
+EST-0796,Base de Datos,54,49,76,67,63,82,54.699999999999996,67.3,61.0,0,Aprobado / Sin riesgo
+EST-0797,Física,98,68,67,50,73,43,85.89999999999999,56.199999999999996,71.05,0,Aprobado / Sin riesgo
+EST-0798,Base de Datos,57,100,85,73,74,52,72.69999999999999,71.2,71.94999999999999,0,Aprobado / Sin riesgo
+EST-0799,Física,33,88,56,64,72,75,51.800000000000004,67.5,59.650000000000006,0,Aprobado / Sin riesgo
+EST-0800,Base de Datos,49,45,36,37,63,43,46.5,45.39999999999999,45.949999999999996,1,Reprobado / En riesgo
+EST-0801,Matemáticas,48,71,100,54,47,56,60.099999999999994,52.1,56.099999999999994,0,Aprobado / Sin riesgo
+EST-0802,Estadística,10,97,46,96,66,65,39.699999999999996,83.89999999999999,61.8,0,Aprobado / Sin riesgo
+EST-0803,Programación,58,66,89,0,70,60,63.49999999999999,27.0,45.25,1,Reprobado / En riesgo
+EST-0804,Base de Datos,37,58,51,76,54,55,44.699999999999996,67.3,56.0,0,Aprobado / Sin riesgo
+EST-0805,Matemáticas,21,49,82,36,51,55,35.5,42.4,38.95,1,Reprobado / En riesgo
+EST-0806,Estadística,64,34,71,16,52,71,55.699999999999996,32.3,44.0,1,Reprobado / En riesgo
+EST-0807,Programación,67,77,76,64,19,55,70.89999999999999,49.6,60.25,0,Aprobado / Sin riesgo
+EST-0808,Estadística,84,41,73,59,46,82,70.0,57.4,63.7,0,Aprobado / Sin riesgo
+EST-0809,Base de Datos,43,77,62,64,76,78,55.1,69.0,62.05,0,Aprobado / Sin riesgo
+EST-0810,Física,30,53,74,48,46,36,41.3,46.199999999999996,43.75,1,Reprobado / En riesgo
+EST-0811,Física,78,80,56,53,60,41,76.39999999999999,53.9,65.14999999999999,0,Aprobado / Sin riesgo
+EST-0812,Estadística,63,86,100,34,83,27,73.6,48.0,60.8,0,Aprobado / Sin riesgo
+EST-0813,Estadística,23,47,83,14,75,57,36.2,36.6,36.400000000000006,1,Reprobado / En riesgo
+EST-0814,Programación,58,74,86,57,63,99,65.6,62.99999999999999,64.3,0,Aprobado / Sin riesgo
+EST-0815,Matemáticas,46,71,79,47,55,60,56.8,50.7,53.75,0,Aprobado / Sin riesgo
+EST-0816,Base de Datos,25,67,33,28,52,68,38.39999999999999,39.2,38.8,1,Reprobado / En riesgo
+EST-0817,Programación,96,68,77,62,85,43,85.7,67.0,76.35,0,Aprobado / Sin riesgo
+EST-0818,Matemáticas,24,85,59,22,51,91,45.8,37.6,41.7,1,Reprobado / En riesgo
+EST-0819,Matemáticas,91,51,65,42,77,77,76.4,56.0,66.2,0,Aprobado / Sin riesgo
+EST-0820,Programación,72,75,72,54,55,100,72.89999999999999,58.9,65.89999999999999,0,Aprobado / Sin riesgo
+EST-0821,Matemáticas,73,66,83,30,83,46,71.89999999999999,47.5,59.699999999999996,0,Aprobado / Sin riesgo
+EST-0822,Matemáticas,61,56,63,28,74,82,59.7,47.2,53.45,0,Aprobado / Sin riesgo
+EST-0823,Matemáticas,39,65,74,10,62,90,50.3,33.599999999999994,41.949999999999996,1,Reprobado / En riesgo
+EST-0824,Física,20,91,70,64,67,80,46.3,66.5,56.4,0,Aprobado / Sin riesgo
+EST-0825,Matemáticas,34,67,37,80,46,28,44.2,64.6,54.4,0,Aprobado / Sin riesgo
+EST-0826,Programación,67,78,73,72,79,82,70.89999999999999,75.1,73.0,0,Aprobado / Sin riesgo
+EST-0827,Estadística,50,49,76,45,82,41,52.300000000000004,55.699999999999996,54.0,0,Aprobado / Sin riesgo
+EST-0828,Estadística,46,43,55,48,71,60,46.0,56.099999999999994,51.05,0,Aprobado / Sin riesgo
+EST-0829,Matemáticas,68,78,58,48,68,66,69.99999999999999,55.8,62.89999999999999,0,Aprobado / Sin riesgo
+EST-0830,Estadística,57,84,9,52,75,63,60.29999999999999,60.0,60.14999999999999,0,Aprobado / Sin riesgo
+EST-0831,Programación,53,75,67,75,62,71,61.0,70.69999999999999,65.85,0,Aprobado / Sin riesgo
+EST-0832,Base de Datos,100,86,77,0,83,62,93.5,31.099999999999998,62.3,0,Aprobado / Sin riesgo
+EST-0833,Física,51,54,79,17,80,60,54.699999999999996,40.2,47.45,1,Reprobado / En riesgo
+EST-0834,Física,26,66,48,41,28,64,40.2,39.4,39.8,1,Reprobado / En riesgo
+EST-0835,Programación,38,70,100,72,71,72,53.8,71.7,62.75,0,Aprobado / Sin riesgo
+EST-0836,Base de Datos,72,70,65,41,85,100,70.69999999999999,60.099999999999994,65.39999999999999,0,Aprobado / Sin riesgo
+EST-0837,Base de Datos,44,53,77,64,88,82,50.0,73.0,61.5,0,Aprobado / Sin riesgo
+EST-0838,Programación,43,84,60,32,70,58,57.0,46.0,51.5,0,Aprobado / Sin riesgo
+EST-0839,Programación,58,38,100,18,59,62,56.199999999999996,34.7,45.45,1,Reprobado / En riesgo
+EST-0840,Programación,85,89,49,76,100,62,82.60000000000001,81.8,82.2,0,Aprobado / Sin riesgo
+EST-0841,Base de Datos,85,70,52,43,93,71,77.2,60.800000000000004,69.0,0,Aprobado / Sin riesgo
+EST-0842,Programación,45,55,88,29,61,60,52.3,41.7,47.0,1,Reprobado / En riesgo
+EST-0843,Matemáticas,60,96,100,79,57,27,74.8,67.2,71.0,0,Aprobado / Sin riesgo
+EST-0844,Física,15,92,82,64,51,63,44.8,60.0,52.4,0,Aprobado / Sin riesgo
+EST-0845,Programación,72,72,69,45,85,72,71.7,59.7,65.7,0,Aprobado / Sin riesgo
+EST-0846,Matemáticas,53,55,50,61,46,93,53.3,59.7,56.5,0,Aprobado / Sin riesgo
+EST-0847,Física,48,53,54,79,28,39,50.099999999999994,59.699999999999996,54.89999999999999,0,Aprobado / Sin riesgo
+EST-0848,Base de Datos,70,67,69,88,51,56,69.0,73.69999999999999,71.35,0,Aprobado / Sin riesgo
+EST-0849,Matemáticas,51,55,85,50,61,43,55.599999999999994,52.599999999999994,54.099999999999994,0,Aprobado / Sin riesgo
+EST-0850,Estadística,59,86,70,35,13,66,68.2,31.5,49.85,1,Reprobado / En riesgo
+EST-0851,Estadística,55,39,44,39,75,44,49.1,50.3,49.7,1,Reprobado / En riesgo
+EST-0852,Matemáticas,29,38,77,35,60,79,36.5,46.9,41.7,1,Reprobado / En riesgo
+EST-0853,Estadística,77,40,76,41,78,88,65.8,56.8,61.3,0,Aprobado / Sin riesgo
+EST-0854,Programación,25,75,82,63,82,48,45.7,67.19999999999999,56.449999999999996,0,Aprobado / Sin riesgo
+EST-0855,Base de Datos,86,50,65,58,60,80,73.1,60.8,66.94999999999999,0,Aprobado / Sin riesgo
+EST-0856,Matemáticas,43,95,67,70,79,81,61.0,73.8,67.4,0,Aprobado / Sin riesgo
+EST-0857,Estadística,87,60,88,56,52,82,78.99999999999999,57.400000000000006,68.19999999999999,0,Aprobado / Sin riesgo
+EST-0858,Estadística,71,81,75,47,48,65,74.4,49.099999999999994,61.75,0,Aprobado / Sin riesgo
+EST-0859,Estadística,58,49,68,53,59,73,56.3,56.8,56.55,0,Aprobado / Sin riesgo
+EST-0860,Matemáticas,18,45,63,0,50,79,30.599999999999998,22.9,26.75,1,Reprobado / En riesgo
+EST-0861,Estadística,53,78,73,52,76,30,62.5,57.0,59.75,0,Aprobado / Sin riesgo
+EST-0862,Estadística,49,43,38,15,100,43,46.099999999999994,43.3,44.699999999999996,1,Reprobado / En riesgo
+EST-0863,Programación,67,71,73,78,90,77,68.8,81.5,75.15,0,Aprobado / Sin riesgo
+EST-0864,Base de Datos,43,70,66,100,69,86,53.4,89.3,71.35,0,Aprobado / Sin riesgo
+EST-0865,Estadística,29,67,81,47,81,62,45.6,58.7,52.150000000000006,0,Aprobado / Sin riesgo
+EST-0866,Física,100,54,80,61,37,77,84.2,55.400000000000006,69.80000000000001,0,Aprobado / Sin riesgo
+EST-0867,Matemáticas,35,71,73,80,55,52,49.599999999999994,69.7,59.65,0,Aprobado / Sin riesgo
+EST-0868,Programación,57,90,54,33,82,52,66.6,49.6,58.099999999999994,0,Aprobado / Sin riesgo
+EST-0869,Base de Datos,86,73,73,30,50,57,80.8,38.7,59.75,0,Aprobado / Sin riesgo
+EST-0870,Base de Datos,32,43,39,70,93,37,36.0,73.60000000000001,54.800000000000004,0,Aprobado / Sin riesgo
+EST-0871,Programación,80,42,68,86,66,92,67.4,80.60000000000001,74.0,0,Aprobado / Sin riesgo
+EST-0872,Estadística,56,69,100,52,54,47,64.3,52.1,58.2,0,Aprobado / Sin riesgo
+EST-0873,Base de Datos,43,86,83,62,36,80,59.900000000000006,55.99999999999999,57.95,0,Aprobado / Sin riesgo
+EST-0874,Física,66,49,85,51,51,29,62.8,48.8,55.8,0,Aprobado / Sin riesgo
+EST-0875,Estadística,35,48,70,54,88,71,42.4,65.89999999999999,54.14999999999999,0,Aprobado / Sin riesgo
+EST-0876,Matemáticas,84,45,88,55,80,53,72.7,62.3,67.5,0,Aprobado / Sin riesgo
+EST-0877,Programación,20,66,80,46,50,81,39.8,50.699999999999996,45.25,1,Reprobado / En riesgo
+EST-0878,Física,39,45,37,30,55,66,40.6,41.1,40.85,1,Reprobado / En riesgo
+EST-0879,Base de Datos,66,58,70,74,59,89,64.0,71.0,67.5,0,Aprobado / Sin riesgo
+EST-0880,Física,62,70,78,57,87,59,66.0,66.2,66.1,0,Aprobado / Sin riesgo
+EST-0881,Matemáticas,58,85,64,45,66,75,66.7,54.3,60.5,0,Aprobado / Sin riesgo
+EST-0882,Física,49,38,41,15,59,59,44.9,32.6,38.75,1,Reprobado / En riesgo
+EST-0883,Matemáticas,69,53,67,56,42,57,64.0,51.900000000000006,57.95,0,Aprobado / Sin riesgo
+EST-0884,Estadística,31,97,65,70,77,66,54.199999999999996,71.69999999999999,62.94999999999999,0,Aprobado / Sin riesgo
+EST-0885,Base de Datos,58,68,63,50,66,100,61.5,59.8,60.65,0,Aprobado / Sin riesgo
+EST-0886,Estadística,76,84,72,61,56,68,78.0,60.2,69.1,0,Aprobado / Sin riesgo
+EST-0887,Matemáticas,100,51,85,39,77,82,83.8,54.7,69.25,0,Aprobado / Sin riesgo
+EST-0888,Matemáticas,42,60,66,81,68,62,49.800000000000004,75.2,62.5,0,Aprobado / Sin riesgo
+EST-0889,Base de Datos,79,62,73,51,63,67,73.3,56.2,64.75,0,Aprobado / Sin riesgo
+EST-0890,Base de Datos,100,56,64,53,71,48,83.2,57.89999999999999,70.55,0,Aprobado / Sin riesgo
+EST-0891,Física,89,94,78,27,70,76,89.39999999999999,44.800000000000004,67.1,0,Aprobado / Sin riesgo
+EST-0892,Programación,17,68,63,20,100,52,36.9,47.2,42.05,1,Reprobado / En riesgo
+EST-0893,Estadística,58,52,71,73,53,47,57.5,64.39999999999999,60.949999999999996,0,Aprobado / Sin riesgo
+EST-0894,Programación,49,84,59,60,53,90,60.49999999999999,60.9,60.699999999999996,0,Aprobado / Sin riesgo
+EST-0895,Base de Datos,18,73,57,57,33,99,38.4,53.99999999999999,46.199999999999996,1,Reprobado / En riesgo
+EST-0896,Estadística,64,67,70,81,59,77,65.5,74.0,69.75,0,Aprobado / Sin riesgo
+EST-0897,Programación,24,60,81,88,69,48,40.5,78.3,59.4,0,Aprobado / Sin riesgo
+EST-0898,Física,43,73,58,66,69,65,53.5,66.8,60.15,0,Aprobado / Sin riesgo
+EST-0899,Física,22,89,29,46,82,86,42.8,60.8,51.8,0,Aprobado / Sin riesgo
+EST-0900,Matemáticas,61,85,42,68,54,87,66.3,65.7,66.0,0,Aprobado / Sin riesgo
+EST-0901,Programación,61,78,66,70,82,64,66.6,73.0,69.8,0,Aprobado / Sin riesgo
+EST-0902,Matemáticas,55,65,72,28,45,51,59.7,35.4,47.55,1,Reprobado / En riesgo
+EST-0903,Matemáticas,60,24,83,57,50,60,51.5,55.199999999999996,53.349999999999994,0,Aprobado / Sin riesgo
+EST-0904,Física,64,61,47,53,78,43,61.400000000000006,59.49999999999999,60.45,0,Aprobado / Sin riesgo
+EST-0905,Física,66,78,59,31,44,56,68.9,37.4,53.150000000000006,0,Aprobado / Sin riesgo
+EST-0906,Matemáticas,61,61,48,45,74,54,59.7,54.6,57.150000000000006,0,Aprobado / Sin riesgo
+EST-0907,Matemáticas,66,68,53,62,62,40,65.3,59.8,62.55,0,Aprobado / Sin riesgo
+EST-0908,Estadística,20,67,71,38,60,87,39.199999999999996,49.5,44.349999999999994,1,Reprobado / En riesgo
+EST-0909,Matemáticas,63,76,47,32,60,54,65.3,42.6,53.95,0,Aprobado / Sin riesgo
+EST-0910,Base de Datos,42,52,71,26,69,100,47.9,46.3,47.099999999999994,1,Reprobado / En riesgo
+EST-0911,Programación,14,97,67,50,54,93,44.2,55.5,49.85,1,Reprobado / En riesgo
+EST-0912,Base de Datos,57,55,76,22,80,51,58.3,42.300000000000004,50.3,1,Reprobado / En riesgo
+EST-0913,Física,44,74,98,33,41,62,58.39999999999999,38.300000000000004,48.349999999999994,1,Reprobado / En riesgo
+EST-0914,Matemáticas,61,95,72,68,80,38,72.3,68.6,70.44999999999999,0,Aprobado / Sin riesgo
+EST-0915,Programación,23,62,79,70,78,92,40.3,74.60000000000001,57.45,0,Aprobado / Sin riesgo
+EST-0916,Base de Datos,69,50,55,76,40,77,61.9,65.3,63.599999999999994,0,Aprobado / Sin riesgo
+EST-0917,Estadística,94,85,78,58,60,62,89.7,59.0,74.35,0,Aprobado / Sin riesgo
+EST-0918,Estadística,51,57,44,34,74,96,52.099999999999994,52.199999999999996,52.14999999999999,0,Aprobado / Sin riesgo
+EST-0919,Programación,52,68,100,62,42,33,61.599999999999994,53.099999999999994,57.349999999999994,0,Aprobado / Sin riesgo
+EST-0920,Física,67,58,54,49,74,65,62.99999999999999,58.099999999999994,60.55,0,Aprobado / Sin riesgo
+EST-0921,Programación,71,63,65,56,61,82,68.0,60.10000000000001,64.05000000000001,0,Aprobado / Sin riesgo
+EST-0922,Matemáticas,20,63,72,87,64,72,38.1,78.6,58.349999999999994,0,Aprobado / Sin riesgo
+EST-0923,Matemáticas,33,64,67,27,36,54,45.7,32.4,39.05,1,Reprobado / En riesgo
+EST-0924,Estadística,59,78,43,23,76,77,63.099999999999994,44.300000000000004,53.7,0,Aprobado / Sin riesgo
+EST-0925,Programación,73,67,63,42,42,64,70.19999999999999,44.199999999999996,57.19999999999999,0,Aprobado / Sin riesgo
+EST-0926,Base de Datos,66,64,73,58,100,77,66.1,72.5,69.3,0,Aprobado / Sin riesgo
+EST-0927,Estadística,20,81,40,34,62,80,40.3,47.0,43.65,1,Reprobado / En riesgo
+EST-0928,Matemáticas,66,64,61,48,58,54,64.89999999999999,51.599999999999994,58.24999999999999,0,Aprobado / Sin riesgo
+EST-0929,Programación,70,65,100,35,72,93,71.5,51.89999999999999,61.699999999999996,0,Aprobado / Sin riesgo
+EST-0930,Base de Datos,70,87,34,76,67,70,71.5,72.7,72.1,0,Aprobado / Sin riesgo
+EST-0931,Programación,35,85,81,35,69,68,54.6,48.5,51.55,0,Aprobado / Sin riesgo
+EST-0932,Programación,77,96,88,57,70,40,83.8,59.199999999999996,71.5,0,Aprobado / Sin riesgo
+EST-0933,Matemáticas,37,63,62,42,82,33,47.3,53.099999999999994,50.199999999999996,1,Reprobado / En riesgo
+EST-0934,Base de Datos,72,78,47,78,73,33,71.3,71.99999999999999,71.64999999999999,0,Aprobado / Sin riesgo
+EST-0935,Física,72,49,31,96,44,83,60.99999999999999,79.1,70.05,0,Aprobado / Sin riesgo
+EST-0936,Matemáticas,66,56,75,79,46,61,63.900000000000006,67.3,65.6,0,Aprobado / Sin riesgo
+EST-0937,Estadística,59,67,64,98,80,57,61.9,88.5,75.2,0,Aprobado / Sin riesgo
+EST-0938,Base de Datos,74,77,71,56,72,67,74.6,61.900000000000006,68.25,0,Aprobado / Sin riesgo
+EST-0939,Matemáticas,15,67,58,35,62,57,34.9,45.3,40.099999999999994,1,Reprobado / En riesgo
+EST-0940,Matemáticas,70,92,62,57,66,85,75.8,62.5,69.15,0,Aprobado / Sin riesgo
+EST-0941,Estadística,64,61,20,73,50,44,58.7,63.199999999999996,60.95,0,Aprobado / Sin riesgo
+EST-0942,Física,45,90,67,13,59,54,60.7,30.9,45.8,1,Reprobado / En riesgo
+EST-0943,Programación,59,84,89,29,68,71,69.5,44.9,57.2,0,Aprobado / Sin riesgo
+EST-0944,Física,74,39,75,33,56,49,63.599999999999994,41.5,52.55,0,Aprobado / Sin riesgo
+EST-0945,Programación,60,64,39,77,70,35,59.1,70.69999999999999,64.89999999999999,0,Aprobado / Sin riesgo
+EST-0946,Programación,75,30,68,34,49,86,60.8,43.699999999999996,52.25,0,Aprobado / Sin riesgo
+EST-0947,Estadística,52,92,95,65,75,61,68.3,67.6,67.94999999999999,0,Aprobado / Sin riesgo
+EST-0948,Estadística,43,45,54,53,48,69,44.699999999999996,53.099999999999994,48.89999999999999,1,Reprobado / En riesgo
+EST-0949,Física,47,75,45,64,38,50,55.2,54.8,55.0,0,Aprobado / Sin riesgo
+EST-0950,Base de Datos,28,100,61,12,56,79,52.9,31.9,42.4,1,Reprobado / En riesgo
+EST-0951,Programación,61,57,79,45,54,67,61.6,49.900000000000006,55.75,0,Aprobado / Sin riesgo
+EST-0952,Programación,44,91,85,74,65,74,62.2,71.3,66.75,0,Aprobado / Sin riesgo
+EST-0953,Matemáticas,60,48,67,66,25,93,57.1,56.400000000000006,56.75,0,Aprobado / Sin riesgo
+EST-0954,Física,51,63,100,19,28,71,59.5,26.900000000000002,43.2,1,Reprobado / En riesgo
+EST-0955,Programación,32,57,95,52,60,86,45.8,57.800000000000004,51.8,0,Aprobado / Sin riesgo
+EST-0956,Base de Datos,23,78,59,61,65,90,43.099999999999994,65.1,54.099999999999994,0,Aprobado / Sin riesgo
+EST-0957,Matemáticas,42,62,36,47,66,47,47.4,52.7,50.05,1,Reprobado / En riesgo
+EST-0958,Estadística,56,84,83,51,65,52,67.1,55.3,61.199999999999996,0,Aprobado / Sin riesgo
+EST-0959,Matemáticas,87,70,64,41,37,63,79.6,42.0,60.8,0,Aprobado / Sin riesgo
+EST-0960,Matemáticas,65,64,86,55,77,50,66.8,61.099999999999994,63.949999999999996,0,Aprobado / Sin riesgo
+EST-0961,Base de Datos,57,70,65,85,70,62,61.699999999999996,78.2,69.95,0,Aprobado / Sin riesgo
+EST-0962,Estadística,18,77,56,65,57,37,39.5,59.8,49.65,1,Reprobado / En riesgo
+EST-0963,Matemáticas,66,67,90,78,48,21,68.7,63.3,66.0,0,Aprobado / Sin riesgo
+EST-0964,Programación,72,100,85,69,73,41,81.69999999999999,67.39999999999999,74.54999999999998,0,Aprobado / Sin riesgo
+EST-0965,Matemáticas,42,63,75,61,44,67,51.599999999999994,56.5,54.05,0,Aprobado / Sin riesgo
+EST-0966,Base de Datos,37,54,57,67,85,58,44.1,71.49999999999999,57.8,0,Aprobado / Sin riesgo
+EST-0967,Programación,81,37,27,58,37,74,62.400000000000006,53.3,57.85,0,Aprobado / Sin riesgo
+EST-0968,Física,64,71,50,31,88,45,64.7,49.5,57.1,0,Aprobado / Sin riesgo
+EST-0969,Estadística,36,85,87,0,65,48,55.8,24.3,40.05,1,Reprobado / En riesgo
+EST-0970,Base de Datos,42,75,66,78,60,72,54.300000000000004,72.0,63.150000000000006,0,Aprobado / Sin riesgo
+EST-0971,Matemáticas,32,73,42,71,65,78,45.3,69.9,57.6,0,Aprobado / Sin riesgo
+EST-0972,Estadística,20,53,58,65,43,53,33.7,57.2,45.45,1,Reprobado / En riesgo
+EST-0973,Matemáticas,50,54,39,35,72,58,50.1,48.39999999999999,49.25,1,Reprobado / En riesgo
+EST-0974,Programación,65,66,54,85,88,77,64.2,85.10000000000001,74.65,0,Aprobado / Sin riesgo
+EST-0975,Programación,45,61,100,99,63,70,55.3,85.3,70.3,0,Aprobado / Sin riesgo
+EST-0976,Estadística,68,45,60,66,58,71,60.3,64.1,62.199999999999996,0,Aprobado / Sin riesgo
+EST-0977,Física,73,59,79,80,34,21,69.4,60.300000000000004,64.85000000000001,0,Aprobado / Sin riesgo
+EST-0978,Estadística,64,82,73,38,86,75,70.3,56.1,63.2,0,Aprobado / Sin riesgo
+EST-0979,Programación,33,58,86,58,75,96,45.800000000000004,66.9,56.35000000000001,0,Aprobado / Sin riesgo
+EST-0980,Matemáticas,90,45,85,85,68,51,76.0,76.5,76.25,0,Aprobado / Sin riesgo
+EST-0981,Programación,57,62,25,0,41,56,55.3,17.9,36.599999999999994,1,Reprobado / En riesgo
+EST-0982,Base de Datos,37,100,67,79,87,56,58.900000000000006,79.1,69.0,0,Aprobado / Sin riesgo
+EST-0983,Física,52,60,70,68,58,62,56.2,64.39999999999999,60.3,0,Aprobado / Sin riesgo
+EST-0984,Programación,46,37,73,62,79,79,46.0,68.8,57.4,0,Aprobado / Sin riesgo
+EST-0985,Programación,66,84,88,57,70,96,73.6,64.8,69.19999999999999,0,Aprobado / Sin riesgo
+EST-0986,Estadística,76,82,70,22,63,78,77.2,39.89999999999999,58.55,0,Aprobado / Sin riesgo
+EST-0987,Programación,71,66,67,54,59,81,69.10000000000001,58.199999999999996,63.650000000000006,0,Aprobado / Sin riesgo
+EST-0988,Base de Datos,29,63,77,68,49,90,44.0,64.5,54.25,0,Aprobado / Sin riesgo
+EST-0989,Física,68,65,69,45,58,53,67.2,49.7,58.45,0,Aprobado / Sin riesgo
+EST-0990,Base de Datos,87,59,75,71,68,82,77.39999999999999,71.2,74.3,0,Aprobado / Sin riesgo
+EST-0991,Programación,66,78,63,53,84,67,69.3,63.7,66.5,0,Aprobado / Sin riesgo
+EST-0992,Base de Datos,73,63,63,40,61,49,69.0,47.199999999999996,58.099999999999994,0,Aprobado / Sin riesgo
+EST-0993,Base de Datos,35,100,67,38,49,70,57.7,44.5,51.1,0,Aprobado / Sin riesgo
+EST-0994,Estadística,65,63,73,53,77,57,65.2,60.599999999999994,62.9,0,Aprobado / Sin riesgo
+EST-0995,Programación,22,76,93,28,29,68,45.3,32.3,38.8,1,Reprobado / En riesgo
+EST-0996,Estadística,41,50,83,73,40,84,47.89999999999999,64.2,56.05,0,Aprobado / Sin riesgo
+EST-0997,Física,25,80,75,60,90,100,46.5,73.0,59.75,0,Aprobado / Sin riesgo
+EST-0998,Física,51,49,56,79,72,53,50.9,74.3,62.599999999999994,0,Aprobado / Sin riesgo
+EST-0999,Programación,66,59,76,67,71,55,64.89999999999999,67.0,65.94999999999999,0,Aprobado / Sin riesgo
+EST-1000,Física,42,77,42,48,77,73,52.5,59.19999999999999,55.849999999999994,0,Aprobado / Sin riesgo
